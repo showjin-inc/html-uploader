@@ -121,28 +121,6 @@
     "pageUrl": "https://share.showjin.co.jp/copain/hhyzo0.html"
   },
   {
-    "id": "2026-10-28T13-54-58",
-    "brand": "sj",
-    "title": "giraflower新サイトの運用画面マニュアル",
-    "author": "萩原",
-    "fileName": "vuelgr.html",
-    "filePath": "showjin/vuelgr.html",
-    "createdAt": "2026-10-28",
-    "expiresAt": "2026-11-27",
-    "pageUrl": "https://share.showjin.co.jp/showjin/vuelgr.html"
-  },
-  {
-    "id": "2026-10-28T14-03-43",
-    "brand": "sj",
-    "title": "giraflower新サイトのチェックリスト",
-    "author": "萩原",
-    "fileName": "zhm1us.html",
-    "filePath": "showjin/zhm1us.html",
-    "createdAt": "2026-10-28",
-    "expiresAt": "2026-11-27",
-    "pageUrl": "https://share.showjin.co.jp/showjin/zhm1us.html"
-  },
-  {
     "id": "2026-10-29T06-18-13",
     "brand": "cp",
     "title": "始業・終業時刻と準備作業に関する勤怠管理　派遣先向け事前説明マニュアル",
@@ -152,17 +130,6 @@
     "createdAt": "2026-10-29",
     "expiresAt": null,
     "pageUrl": "https://share.showjin.co.jp/copain/95vcti.html"
-  },
-  {
-    "id": "2026-10-29T15-59-08",
-    "brand": "sj",
-    "title": "コパンdots導入プラン",
-    "author": "萩原",
-    "fileName": "o9homn.html",
-    "filePath": "showjin/o9homn.html",
-    "createdAt": "2026-10-29",
-    "expiresAt": "2026-11-28",
-    "pageUrl": "https://share.showjin.co.jp/showjin/o9homn.html"
   },
   {
     "id": "2026-11-04T23-25-00",
@@ -427,5 +394,16 @@
     "createdAt": "2026-11-27",
     "expiresAt": null,
     "pageUrl": "https://share.showjin.co.jp/showjin/ca3uvp.html"
+  },
+  {
+    "id": "2026-11-30T01-42-42",
+    "brand": "sj",
+    "title": "マッチンググッドの源泉徴収票の出力方法",
+    "author": "萩原",
+    "fileName": "va4dbb.html",
+    "filePath": "showjin/va4dbb.html",
+    "createdAt": "2026-11-30",
+    "expiresAt": null,
+    "pageUrl": "https://share.showjin.co.jp/showjin/va4dbb.html"
   }
 ]
