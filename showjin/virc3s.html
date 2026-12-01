@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ハナバッカ YouTube試算</title>
+<style>
+:root{--bg:#faf8f5;--card:#fff;--ink:#1f1d1a;--sub:#5d5850;--line:#e4ded5;--accent:#b4473a;--accent2:#2f6b57;--warn:#9a6a00;--chip:#f3eee7}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#17161a;--card:#211f24;--ink:#eeeae4;--sub:#a9a39a;--line:#3a363d;--accent:#e2786b;--accent2:#6fc0a2;--warn:#e0b04a;--chip:#2c2930}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;line-height:1.75;font-size:15px}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:24px;margin:0 0 4px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:20px}
+h2{font-size:19px;margin:36px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:16px;margin:20px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0}
+.concl{border:2px solid var(--accent)}
+.concl ol{margin:6px 0 0;padding-left:22px}
+.concl li{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--chip);font-weight:600}
+td.n{text-align:right;white-space:nowrap}
+.wrap{overflow-x:auto;margin:10px 0}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;margin-left:4px;vertical-align:middle;white-space:nowrap}
+.ok{background:rgba(47,107,87,.15);color:var(--accent2)}
+.est{background:rgba(154,106,0,.15);color:var(--warn)}
+.un{background:rgba(180,71,58,.13);color:var(--accent)}
+.note{color:var(--sub);font-size:13px}
+ul{padding-left:20px}
+.big{font-size:20px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+a{color:var(--accent2)}
+</style>
+</head>
+<body>
+<main>
+<h1>参考2チャンネルのYouTube収益とハナバッカの可能性</h1>
+<div class="meta">作成 2026-12-01 ／ 数値は2026-12-01 14時台（JST）にYouTube公開ページで確認 ／ 凡例：<span class="tag ok">確認済み</span><span class="tag est">推計・仮定</span><span class="tag un">未確認</span></div>
+
+<div class="card concl">
+<div class="big">結論：広告収益だけではハナバッカは回収できない。本業（コパン・花JOB・ハナワク）の採用・集客と、花屋さんからの出演料で評価すべき。</div>
+<ol>
+<li><b>パティシエ・ノート（花業界に近いニッチ規模）は広告で年4万〜12万円程度</b><span class="tag est">推計</span>。登録者9,030人・月約4万再生。制作1本分にも届かない。</li>
+<li><b>現場メシ（建設業界）は広告で年240万〜720万円程度</b><span class="tag est">推計</span>。ただし本当の収益源は、運営会社（株式会社AIMY）が企業へ「出演」を提案する法人営業と、人材紹介サービス「現場ネクスト」と見られる<span class="tag est">求人票からの推測</span>。これはコパン・花JOBの構造とほぼ同じ。</li>
+<li><b>ハナバッカは標準シナリオ（3年で登録1.2万人）でも広告は年9万円前後</b>、制作費は内製で年約530万円<span class="tag est">仮定</span>。広告で賄えるのは2%未満。楽観（3年で5万人）でも1割弱。</li>
+<li><b>2027年2月からYouTubeの収益化条件が厳しくなる</b><span class="tag ok">公式</span>。新規参加は「直近365日で総再生時間8,000時間」、ショートの収益分配は「90日で1,000万回再生」以上のみ。ハナバッカのショートは実質、広告収益ゼロ前提で考える。</li>
+<li>判断の軸は「動画1本あたりで、コパン登録・花JOB応募・ハナワク登録・花屋の出演申込が何件取れるか」。下の損益分岐の目安（標準で年106人相当、または出演料1本15万円×月4本）を基準にKPIを置くことを推奨。</li>
+</ol>
+</div>
+
+<h2>1. 参考2チャンネルの実数</h2>
+<div class="wrap"><table>
+<tr><th>項目</th><th>現場メシ【職人ドキュメンタリー】<br><span class="note">@genba_meshi（建設・職人）</span></th><th>パティシエ・ノート<br><span class="note">@patissiersnotes_official（洋菓子）</span></th></tr>
+<tr><td>登録者</td><td class="n">45,500人 <span class="tag ok">確認</span></td><td class="n">9,030人 <span class="tag ok">確認</span></td></tr>
+<tr><td>総再生回数</td><td class="n">40,664,380回 <span class="tag ok">確認</span></td><td class="n">623,957回 <span class="tag ok">確認</span></td></tr>
+<tr><td>動画本数（ショート含む）</td><td class="n">1,279本 <span class="tag ok">確認</span></td><td class="n">166本 <span class="tag ok">確認</span></td></tr>
+<tr><td>開設日（YouTube表示）</td><td class="n">2024-04-01</td><td class="n">2024-08-15</td></tr>
+<tr><td>月間再生（直近）</td><td class="n">約232万回/月 <span class="tag est">推計</span><br><span class="note">9/24時点の累計（Social Blade）と12/1の累計の差 519万回÷68日</span></td><td class="n">約4万回/月 <span class="tag est">推計</span><br><span class="note">開設以来の平均（直近の月間値は取得できず）</span></td></tr>
+<tr><td>長尺の投稿頻度</td><td>直近約3か月で28本 → <b>月9〜10本</b>（15〜25分、企業・職人密着）</td><td>直近約9か月で約30本 → <b>月3〜4本</b>（30〜46分インタビュー、7〜12分「朝の厨房」、12〜17分「ミルフイユ・メモ」）</td></tr>
+<tr><td>長尺の再生（直近、公開後の累計）</td><td>28本の中央値 <b>1.55万回</b>、平均2.81万回。最小2,900回〜最大14.4万回</td><td>インタビュー13本の中央値 <b>2,500回</b>／朝の厨房12本の中央値 <b>5,250回</b>／ミルフイユ4本の中央値2,800回</td></tr>
+<tr><td>ショートの再生</td><td>340〜4,300回（直近6本）</td><td>830〜1,700回（直近6本、ホテルのクリスマスケーキ速報など）</td></tr>
+<tr><td>人気動画</td><td>170万回（23分）、160万回、120万回。いずれも約1〜2年前</td><td>上位は未確認</td></tr>
+<tr><td>運営・体制</td><td>株式会社AIMY（求人票より）。概要欄で「取材させていただける企業様を募集中」、職人向け無料キャリア相談「現場メシエージェント」へ誘導</td><td>聞き手：瀬戸理恵子、撮影：合田昌弘、デザイン：庄司誠（望月印刷／エビタイ・デザイン）の少人数体制（概要欄）</td></tr>
+<tr><td>収益化（YPP）の有無</td><td>未確認 <span class="tag un">未確認</span></td><td>未確認 <span class="tag un">未確認</span></td></tr>
+</table></div>
+<p class="note">ショートと長尺の本数の内訳、視聴者の年齢・性別、平均視聴時間は公開されていないため未確認です。「月」「週」の表示はYouTubeの丸め表示です。</p>
+
+<h2>2. 広告単価の前提（日本）</h2>
+<div class="card">
+<ul>
+<li><b>RPM</b>＝1,000回再生あたりのクリエイター収益（YouTubeの取り分を引いた後）。<b>CPM</b>は広告主が払う単価で、RPMより高い。<span class="tag ok">YouTube公式ヘルプ</span></li>
+<li>日本の長尺RPMの相場：<b>1,000回あたり100〜300円</b>（1再生0.1〜0.3円）、ショートは<b>10〜30円</b>。<span class="tag est">民間記事の幅を採用、出典は記事内でも数値の幅にばらつきあり</span></li>
+<li>本資料は長尺RPM <b>100円（低）／150円（中）／300円（高）</b>、ショートRPM 10／15／30円で計算。</li>
+</ul>
+<h3>2027年2月1日からのYPP変更（YouTube公式ブログ 2026-08-11）</h3>
+<ul>
+<li>新規の収益化申込：<b>直近365日の総再生時間8,000時間</b>、または直近90日のショート再生2,000万回。<span class="tag ok">公式</span></li>
+<li>ショートの広告収益分配：<b>直近90日でショート1,000万回再生</b>に達したチャンネルのみ。<span class="tag ok">公式</span></li>
+<li>既存のYPP参加者には新しい参加条件は影響しない（ショート分配の条件は全員に適用）。ハナバッカはこれから申請するので<b>新条件が適用される</b>。</li>
+</ul>
+</div>
+
+<h2>3. 2チャンネルの推定収益</h2>
+<div class="wrap"><table>
+<tr><th>収益源</th><th>現場メシ</th><th>パティシエ・ノート</th></tr>
+<tr><td>広告（月）<span class="tag est">推計</span></td><td class="n">約20万〜60万円<br><span class="note">中位30万円</span></td><td class="n">約3,500〜1万円<br><span class="note">中位5,200円</span></td></tr>
+<tr><td>広告（年）<span class="tag est">推計</span></td><td class="n"><b>約240万〜720万円</b></td><td class="n"><b>約4万〜12万円</b></td></tr>
+<tr><td>企業の出演料・タイアップ</td><td>あり（運営会社が採用・集客中の企業へ出演を提案する法人営業を募集）。直近の長尺は社名入りの企業密着がほとんど。単価は<span class="tag un">未確認</span></td><td>見える範囲では不明<span class="tag un">未確認</span></td></tr>
+<tr><td>人材紹介・送客</td><td>人材紹介「現場ネクスト」、無料キャリア相談（LINE登録）へ誘導。<b>メディア→求職者集客→紹介</b>の構造</td><td>なし（見える範囲）</td></tr>
+</table></div>
+<p class="note">計算：月間再生×長尺比率85%（仮定）×長尺RPM＋残り×ショートRPM。現場メシはSocial Blade（9月下旬時点）でも日次の推定収益が1日数十〜数百ドルと幅が大きく、広告だけで月10本の制作体制を維持するのは難しい水準と見ています（推測）。</p>
+
+<h2>4. ハナバッカのシミュレーション（1〜3年）</h2>
+<div class="card">
+<b>市場規模の差</b>：建設業の就業者は478万人（2025年平均、国交省資料）<span class="tag ok">確認</span>。生花店は約2.1万件（2017年の記事、10年前の2.8万件から減少）<span class="tag est">古い数値</span>。花業界の視聴者の母数は建設の数十分の一と見るべきで、<b>現実的な基準はパティシエ・ノート、上限の参考が現場メシ</b>です。
+</div>
+<h3>前提（すべて仮定）</h3>
+<div class="wrap"><table>
+<tr><th>シナリオ</th><th>本数（月）</th><th>想定</th></tr>
+<tr><td>保守</td><td>本編2本＋切り抜きショート4本</td><td>パティシエ・ノートの下位並み。本編平均1,000〜2,000回</td></tr>
+<tr><td>標準</td><td>本編4本＋ショート8本</td><td>パティシエ・ノート並み。3年目に月8万再生</td></tr>
+<tr><td>楽観</td><td>本編6本＋ショート15本</td><td>「花屋さんの人生ドラマ」型で時々バズる。3年目に現場メシの約4分の1（月60万再生）</td></tr>
+</table></div>
+<p class="note">共通の仮定：再生の80%が長尺、長尺の平均視聴時間7分（25分動画の約3割）、ショートは1,000万回/90日に届かないため広告収益0。年間再生は「年初と年末の月間再生の平均×12」。</p>
+
+<div class="wrap"><table>
+<tr><th>シナリオ</th><th>年</th><th>登録者（年末）</th><th>月間再生（年末）</th><th>年間再生</th><th>年間視聴時間</th><th>収益化</th><th>広告収益/年<br><span class="note">低／中／高</span></th></tr>
+<tr><td rowspan="3">保守</td><td>1年目</td><td class="n">1,000</td><td class="n">5,000</td><td class="n">3万</td><td class="n">2,800h</td><td>×（8,000h未達）</td><td class="n">0円</td></tr>
+<tr><td>2年目</td><td class="n">2,500</td><td class="n">1.5万</td><td class="n">12万</td><td class="n">1.1万h</td><td>○</td><td class="n">1.0／1.4／2.9万円</td></tr>
+<tr><td>3年目</td><td class="n">4,000</td><td class="n">2.5万</td><td class="n">24万</td><td class="n">2.2万h</td><td>○</td><td class="n">1.9／2.9／5.8万円</td></tr>
+<tr><td rowspan="3">標準</td><td>1年目</td><td class="n">3,000</td><td class="n">2万</td><td class="n">12万</td><td class="n">1.1万h</td><td>△（年の後半に達成）</td><td class="n">0〜1万円</td></tr>
+<tr><td>2年目</td><td class="n">7,000</td><td class="n">4.5万</td><td class="n">39万</td><td class="n">3.6万h</td><td>○</td><td class="n">3.1／4.7／9.4万円</td></tr>
+<tr><td>3年目</td><td class="n">12,000</td><td class="n">8万</td><td class="n">75万</td><td class="n">7万h</td><td>○</td><td class="n">6.0／<b>9.0</b>／18万円</td></tr>
+<tr><td rowspan="3">楽観</td><td>1年目</td><td class="n">8,000</td><td class="n">8万</td><td class="n">48万</td><td class="n">4.5万h</td><td>○（数か月で達成）</td><td class="n">3〜11万円</td></tr>
+<tr><td>2年目</td><td class="n">25,000</td><td class="n">30万</td><td class="n">228万</td><td class="n">21万h</td><td>○</td><td class="n">18／27／55万円</td></tr>
+<tr><td>3年目</td><td class="n">50,000</td><td class="n">60万</td><td class="n">540万</td><td class="n">50万h</td><td>○</td><td class="n">43／<b>65</b>／130万円</td></tr>
+</table></div>
+
+<h3>制作コストとの比較（年額）</h3>
+<div class="wrap"><table>
+<tr><th>シナリオ</th><th>内製<br><span class="note">本編10万円/本・ショート0.5万円/本</span></th><th>外注<br><span class="note">本編25万円/本・ショート0.7万円/本</span></th><th>3年目の広告（中位）</th><th>広告で賄える割合（内製）</th></tr>
+<tr><td>保守</td><td class="n">264万円</td><td class="n">634万円</td><td class="n">2.9万円</td><td class="n">約1%</td></tr>
+<tr><td>標準</td><td class="n"><b>528万円</b></td><td class="n">1,267万円</td><td class="n">9.0万円</td><td class="n"><b>約2%</b></td></tr>
+<tr><td>楽観</td><td class="n">810万円</td><td class="n">1,926万円</td><td class="n">65万円</td><td class="n">約8%</td></tr>
+</table></div>
+<p class="note">内製単価は「撮影1日＋編集2〜3日＝約4人日×日額2.5万円」の仮定（機材の初期費用は別、未確認）。外注単価は相場記事の「撮影＋編集 10万〜50万円/本」「ショート編集 3,000〜1万円/本」の中間付近（atsoho 2026-08-26更新）。対談・解説形式のフル外注は50万〜200万円/本の例もあり、外注はさらに高くなる可能性があります。</p>
+
+<h2>5. 判断材料：何で元を取るか</h2>
+<div class="grid">
+<div class="card"><b>A. 広告収益</b><br>どのシナリオでも制作費の1割未満。<b>単独の事業としては成立しない</b>。収益化はおまけ扱いが妥当。</div>
+<div class="card"><b>B. 本業への送客（推奨）</b><br>現場メシと同じ「メディア→求職者を集める→紹介・派遣」。標準の年528万円は、1人の登録・稼働を5万円相当（採用広告費の換算、仮定）とすると<b>年106人・月9人</b>で回収。コパン登録・花JOB応募・ハナワク登録を動画経由で計測する仕組みが前提。</div>
+<div class="card"><b>C. 花屋さんの出演料</b><br>現場メシ型。採用・集客に困っている花屋さんに出演を提案。<b>1本15万円×月4本＝年720万円</b>で標準の内製費を上回る（単価は仮定、相場は未確認）。花JOB掲載とのセット販売も考えられる。</div>
+</div>
+<div class="card">
+<b>推奨（意見）</b>：まずは保守〜標準の本数（本編月2〜4本）で始め、半年で次の数値を見て拡大を判断する。
+<ul>
+<li>動画経由のコパン登録・花JOB応募・ハナワク登録の件数（概要欄リンクにUTMを付けて計測）</li>
+<li>出演してくれた花屋さんのうち、有料出演や花JOB掲載に興味を示した割合</li>
+<li>本編の平均視聴時間（8,000時間/年に届くペースか）</li>
+</ul>
+ショートは広告収益ゼロ前提なので、<b>本編への誘導と認知</b>の役割に絞り、作り込みすぎない。
+</div>
+
+<h2>6. 企画への示唆（2チャンネルから見えたこと）</h2>
+<ul>
+<li><b>現場メシで伸びるのは「人生ドラマ」</b>：14.4万回「父の最後の贈り物」、12.8万回「父が遺し母が守り息子が継いだ会社」、5.6万回「4年目の若手鉄筋工」。技術や会社紹介中心の回は3,000〜1万回台。花屋さんでも「なぜこの仕事を選んだか」「継いだ・辞めかけた」を軸にすると伸びやすい（推測）。</li>
+<li><b>パティシエ・ノートでは短い密着が長いインタビューの約2倍再生</b>：「朝の厨房」7〜12分の中央値5,250回、30〜46分インタビューは2,500回。ハナバッカの本編25分は妥当な長さだが、<b>「花屋さんの朝の仕入れ」など10分前後の密着</b>を併用すると再生を稼ぎやすい。</li>
+<li>現場メシは企業名・地域をタイトルに入れている（例：「｜平沼精密｜大阪」）。出演店の宣伝になり、出演料モデルとも相性が良い。</li>
+</ul>
+
+<h2>7. 未確認事項</h2>
+<ul>
+<li>両チャンネルが収益化（YPP）しているか、実際のRPM</li>
+<li>現場メシの出演料の単価、人材紹介の実績</li>
+<li>パティシエ・ノートの直近の月間再生数（開設以来の平均で代用）、運営の収益モデル</li>
+<li>花業界の就業者数の最新値（生花店の件数は2017年の記事）</li>
+<li>ハナバッカの機材費、社内の人件費単価、コパン等の1登録あたりの価値（本資料は仮定値）</li>
+</ul>
+
+<h2>出典</h2>
+<ul class="note">
+<li>YouTube 各チャンネルの公開ページ（チャンネル概要・動画一覧、2026-12-01閲覧）</li>
+<li><a href="https://socialblade.com/youtube/handle/genba_meshi">Social Blade 現場メシ</a>（2026-09-24〜10-07の日次値）</li>
+<li><a href="https://support.google.com/youtube/answer/9314357?hl=ja">YouTubeヘルプ：RPMとCPMの違い</a></li>
+<li><a href="https://blog.youtube/intl/ja-jp/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/">YouTube公式ブログ：YPPの変更（2026-08-11）</a></li>
+<li><a href="https://lifestyle.assist-all.co.jp/youtube-100k-views-earnings-guide/">YouTube 10万再生の収益目安（2025-09-25）</a></li>
+<li><a href="https://atsoho.com/blog/youtube-production-cost">YouTube動画制作の外注費用相場（2026-08-26更新）</a></li>
+<li><a href="https://www.wantedly.com/companies/company_8509984/projects">株式会社AIMY 募集ページ（Wantedly）</a></li>
+<li><a href="https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002028160.pdf">国土交通省 建設業就業者の現状</a></li>
+<li><a href="https://dime.jp/genre/396543/2/">DIME 生花店の登録件数（2017-06-12）</a></li>
+</ul>
+</main>
+</body>
+</html>
