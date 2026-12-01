@@ -405,5 +405,16 @@
     "createdAt": "2026-11-30",
     "expiresAt": null,
     "pageUrl": "https://share.showjin.co.jp/showjin/va4dbb.html"
+  },
+  {
+    "id": "2026-12-01T00-09-22",
+    "brand": "sj",
+    "title": "ハナバッカ機材選定",
+    "author": "萩原",
+    "fileName": "pgw1fz.html",
+    "filePath": "showjin/pgw1fz.html",
+    "createdAt": "2026-12-01",
+    "expiresAt": "2026-12-31",
+    "pageUrl": "https://share.showjin.co.jp/showjin/pgw1fz.html"
   }
 ]
