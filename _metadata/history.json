@@ -416,5 +416,16 @@
     "createdAt": "2026-12-01",
     "expiresAt": "2026-12-31",
     "pageUrl": "https://share.showjin.co.jp/showjin/pgw1fz.html"
+  },
+  {
+    "id": "2026-12-01T01-39-50",
+    "brand": "sj",
+    "title": "ハナバッカLP試作",
+    "author": "萩原",
+    "fileName": "5spcrk.html",
+    "filePath": "showjin/5spcrk.html",
+    "createdAt": "2026-12-01",
+    "expiresAt": "2026-12-31",
+    "pageUrl": "https://share.showjin.co.jp/showjin/5spcrk.html"
   }
 ]
