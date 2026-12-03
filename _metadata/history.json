@@ -330,17 +330,6 @@
     "pageUrl": "https://share.showjin.co.jp/showjin/etcsgh.html"
   },
   {
-    "id": "2026-11-25T07-51-07",
-    "brand": "cp",
-    "title": "2026/11/25時点の状況と稼働UP施策のまとめ",
-    "author": "萩原",
-    "fileName": "1nlrq0.html",
-    "filePath": "copain/1nlrq0.html",
-    "createdAt": "2026-11-25",
-    "expiresAt": "2026-12-02",
-    "pageUrl": "https://share.showjin.co.jp/copain/1nlrq0.html"
-  },
-  {
     "id": "2026-11-25T09-16-19",
     "brand": "cp",
     "title": "（再）コパンshowcaseまとめ2026/11/25",
@@ -493,5 +482,16 @@
     "createdAt": "2026-12-02",
     "expiresAt": null,
     "pageUrl": "https://share.showjin.co.jp/copain/78ntg9.html"
+  },
+  {
+    "id": "2026-12-03T08-18-38",
+    "brand": "sj",
+    "title": "ハナバッカ #00 対談の構成たたき台",
+    "author": "萩原 広",
+    "fileName": "1c0io9.html",
+    "filePath": "showjin/1c0io9.html",
+    "createdAt": "2026-12-03",
+    "expiresAt": "2027-01-02",
+    "pageUrl": "https://share.showjin.co.jp/showjin/1c0io9.html"
   }
 ]
