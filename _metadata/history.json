@@ -132,17 +132,6 @@
     "pageUrl": "https://share.showjin.co.jp/copain/95vcti.html"
   },
   {
-    "id": "2026-11-04T23-25-00",
-    "brand": "sj",
-    "title": "hanabaccaたたき台_萩原作成",
-    "author": "萩原",
-    "fileName": "v17bng.html",
-    "filePath": "showjin/v17bng.html",
-    "createdAt": "2026-11-04",
-    "expiresAt": "2026-12-04",
-    "pageUrl": "https://share.showjin.co.jp/showjin/v17bng.html"
-  },
-  {
     "id": "2026-11-06T03-33-53",
     "brand": "cp",
     "title": "令和8年分 年末調整対象者の判定ルール",
@@ -493,5 +482,16 @@
     "createdAt": "2026-12-03",
     "expiresAt": "2027-01-02",
     "pageUrl": "https://share.showjin.co.jp/showjin/1c0io9.html"
+  },
+  {
+    "id": "2026-12-08T02-47-32",
+    "brand": "cp",
+    "title": "ブレーメン採用率改善",
+    "author": "石井　愛",
+    "fileName": "dozlpx.html",
+    "filePath": "copain/dozlpx.html",
+    "createdAt": "2026-12-08",
+    "expiresAt": null,
+    "pageUrl": "https://share.showjin.co.jp/copain/dozlpx.html"
   }
 ]
