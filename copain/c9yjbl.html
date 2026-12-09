@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirWork有料広告 試験運用</title>
+<meta name="claude:search" content="AirWorkの有料広告（クリック課金）の仕組み、相場、設定手順、予算シミュレーションをまとめた社内共有資料。50個の点が1件の応募につながる図、12日間の日別カレンダー帯、日額と日数を入れると総額・クリック数・応募見込みが出る計算機、手順リストで構成。求人広告の運用メモ、採用広告レポート。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: 社内共有の運用レポート。結論先頭、静かな本文
+   IDEA 花屋の伝票と値札。日ごとの予算を並べたカレンダー帯
+   PICTURE 50個のクリック点が1件の応募に集まる図＋12日間の帯
+   COLOUR 深い葉の緑の帯、白、差し色に花のローズ
+   TYPE Zen Kaku Gothic New + Noto Sans JP
+   LAYOUT 上部に結論と主要数値、その下に全幅の図。以降は見出し＋本文の1列 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1512);--ink:light-dark(#16201b,#e9efeb);--mute:light-dark(#55625b,#a6b4ac);--line:light-dark(#dfe6e1,#25332c);--leaf:#173f2e;--leafink:#f2f7f3;--mint:light-dark(#e8f3ec,#16251e);--rose:light-dark(#d83a62,#ff7d9c);--card:light-dark(#f6f8f6,#131d18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;letter-spacing:-.01em;line-height:1.25;margin:0}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1080px;margin:0 auto}
+.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--leaf);color:var(--leafink)}
+.top h1{font-size:clamp(30px,4.6vw,46px);font-weight:900;text-wrap:balance}
+.meta{font-size:14px;opacity:.8;margin:0 0 10px}
+.lead{font-size:17px;max-width:46em;margin:14px 0 0}
+.lead b{color:#ffd2dd}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:rgba(255,255,255,.18);margin-top:26px;border:1px solid rgba(255,255,255,.18)}
+.kpis div{background:var(--leaf);padding:14px 16px}
+.kpis span{display:block;font-size:13px;opacity:.8}
+.kpis strong{font:700 clamp(22px,3vw,30px)/1.2 "Zen Kaku Gothic New",sans-serif;white-space:nowrap}
+.kpis small{font-size:14px;font-weight:500}
+</style>
+<header class="band top">
+<div class="wrap">
+<p class="meta">社内共有｜求人媒体運用｜2026年12月9日のAirWork担当者レクチャーより</p>
+<h1>AirWork有料広告を12日間、日額3,416円で試します</h1>
+<p class="lead">期間は<b>12月9日〜20日</b>、総額の上限は<b class="n">40,992円</b>です。AirWorkの実績値どおりなら、<b>約390クリック・応募7〜8件</b>が見込めます。終了後に実際の応募単価を確認し、次の予算を決めます。</p>
+<div class="kpis">
+<div><span>日額</span><strong>3,416<small>円</small></strong></div>
+<div><span>期間</span><strong>12<small>日間</small></strong></div>
+<div><span>総額の上限</span><strong>40,992<small>円</small></strong></div>
+<div><span>応募の見込み</span><strong>7〜8<small>件</small></strong></div>
+</div>
+</div>
+</header>
+
+<style>
+.pic{background:var(--mint)}
+.pic h2{font-size:clamp(22px,2.6vw,28px)}
+.pic p{margin:6px 0 0;color:var(--mute)}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,13em);gap:clamp(14px,3vw,32px);align-items:center;margin-top:22px}
+.dots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(4px,.8vw,8px)}
+.dots i{aspect-ratio:1;border-radius:50%;background:color-mix(in srgb,var(--leaf) 75%,var(--mint));display:block;max-width:34px}
+:root[data-theme=dark] .dots i{background:#4d8a6c}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .dots i{background:#4d8a6c}}
+.dotcap{font-size:14px;color:var(--mute);margin-top:8px}
+.arrow{font-size:28px;color:var(--rose);font-weight:700}
+.app{aspect-ratio:1;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-content:center;text-align:center;padding:12px;max-width:13em;width:100%}
+.app strong{font:900 clamp(26px,3.4vw,36px)/1.1 "Zen Kaku Gothic New",sans-serif}
+.app span{font-size:14px}
+.cal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:30px}
+.cal div{background:var(--bg);border:1px solid var(--line);padding:8px 4px;text-align:center;font-size:13px;line-height:1.35}
+.cal b{display:block;font-size:16px}
+.cal .we b{color:var(--rose)}
+.calcap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--mute);margin-top:8px}
+@media (max-width:600px){.flow{grid-template-columns:1fr}.arrow{transform:rotate(90deg);justify-self:center}.app{justify-self:center;max-width:11em}.cal{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+<section class="band pic">
+<div class="wrap">
+<h2>約50クリックで応募1件。応募1件あたり約5,400円</h2>
+<p>AirWorkはクリック課金です。応募ではなく、求人がクリックされた時点で費用がかかります。</p>
+<div class="flow">
+<div><div class="dots" id="dots"></div><div class="dotcap">1クリック平均 <span class="n">105円</span> × 約50クリック</div></div>
+<div class="arrow" aria-hidden="true">→</div>
+<div class="app"><span>応募 1件</span><strong class="n">≈5,400円</strong><span>応募単価</span></div>
+</div>
+<div class="cal" id="cal"></div>
+<div class="calcap"><span>12月9日（水）〜20日（日）　各日 <span class="n">3,416円</span> まで</span><span>合計 <span class="n">40,992円</span></span></div>
+</div>
+</section>
+
+<style>
+.doc h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:12px}
+.doc h3{font-size:18px;margin:22px 0 6px}
+.doc p,.doc li{max-width:44em}
+.doc+.doc{border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:700;font-size:14px;color:var(--mute)}
+td.r,th.r{text-align:right}
+tr.pick td{background:var(--mint);font-weight:700}
+.note{font-size:14px;color:var(--mute)}
+@media (max-width:600px){table{font-size:13px}th,td{padding:7px 5px}}
+</style>
+<section class="band doc">
+<div class="wrap two">
+<div>
+<h2>相場：派遣・フローリスト・東京都の実績値</h2>
+<p>AirWork担当者が「派遣社員 × フローリスト × 東京都」の条件で調べた数字です。</p>
+<table>
+<tr><th>項目</th><th class="r">数値</th></tr>
+<tr><td>1クリックの平均単価</td><td class="r n">105円</td></tr>
+<tr><td>応募1件までのクリック数</td><td class="r n">約50回</td></tr>
+<tr><td>応募単価（1応募の平均コスト）</td><td class="r n">約5,400円</td></tr>
+<tr><td>平均時給（派遣のみ）</td><td class="r n">1,800円</td></tr>
+</table>
+<p class="note">クリック単価は株価のように日々変動します。応募単価は、クリック単価とクリック数を掛けて担当者が出した目安です。</p>
+</div>
+<div>
+<h3>平均時給1,800円は高めに出ています</h3>
+<p>「1,700〜1,900円」のように幅のある求人は、中間の1,800円で集計されます。実際は1,700円前後とみられます。</p>
+<p>花業界の中でも、葬儀は時給が高く、小売やウェディングは1,500円前後です。母数が少ないため、葬儀の案件がまとめて出ると平均が上がりやすいと考えられます。</p>
+<h3>そもそも母数が少ない</h3>
+<p>フローリストの派遣は、同業の派遣会社が数社しかありません。応募が集まりにくい前提で見る必要があります。</p>
+</div>
+</div>
+</section>
+
+<section class="band doc">
+<div class="wrap">
+<h2>予算の考え方：応募単価 × 必要な応募数</h2>
+<p>採用1人に何件の応募が必要かで、予算の目安が決まります。10件で1人決まるなら1人あたり約5.4万円、5件なら約2.7万円です。</p>
+<h3>検討した予算パターン</h3>
+<div class="scroll">
+<table>
+<tr><th>パターン</th><th class="r">日額</th><th class="r">日数</th><th class="r">総額</th><th class="r">クリック</th><th class="r">応募</th></tr>
+<tr><td>月1万円</td><td class="r n">約330円</td><td class="r n">30日</td><td class="r n">10,000円</td><td class="r n">約95回</td><td class="r n">約2件</td></tr>
+<tr><td>半月1万円</td><td class="r n">約670円</td><td class="r n">15日</td><td class="r n">10,000円</td><td class="r n">約95回</td><td class="r n">約2件</td></tr>
+<tr><td>日額4,484円で半月</td><td class="r n">4,484円</td><td class="r n">15日</td><td class="r n">67,260円</td><td class="r n">約640回</td><td class="r n">約12件</td></tr>
+<tr class="pick"><td>今回の試験運用</td><td class="r n">3,416円</td><td class="r n">12日</td><td class="r n">40,992円</td><td class="r n">約390回</td><td class="r n">7〜8件</td></tr>
+</table>
+</div>
+<p class="note">クリック数は総額÷105円、応募数は総額÷5,400円で計算した目安です。AirWorkは100円単位で入力するため、日額は300円や600円などに丸めるか、「総額」で指定します。</p>
+</div>
+</section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,3vw,36px);align-items:stretch;margin-top:8px}
+.inputs{display:grid;gap:14px;align-content:start}
+.inputs label{font-size:14px;font-weight:700;display:block;margin-bottom:4px}
+.inputs input{font:16px "Noto Sans JP",sans-serif;width:100%;max-width:14em;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+.inputs input:focus-visible{outline:3px solid var(--rose);outline-offset:1px}
+.res{background:var(--leaf);color:var(--leafink);border-radius:8px;padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:16px;align-content:center}
+.res span{display:block;font-size:13px;opacity:.85}
+.res strong{font:900 clamp(24px,3.2vw,34px)/1.15 "Zen Kaku Gothic New",sans-serif;white-space:nowrap}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.presets button{font:14px "Noto Sans JP",sans-serif;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:20px;background:var(--card);color:var(--ink);cursor:pointer}
+.presets button:hover{border-color:var(--rose)}
+@media (max-width:700px){.calc{grid-template-columns:1fr}}
+</style>
+<section class="band doc">
+<div class="wrap">
+<h2>試算ツール</h2>
+<p>日額と日数を入れると、総額とクリック数・応募数の目安が出ます。</p>
+<div class="calc">
+<div class="inputs">
+<div><label for="day">日額（円）</label><input id="day" type="number" inputmode="numeric" min="100" step="1" value="3416"></div>
+<div><label for="len">日数</label><input id="len" type="number" inputmode="numeric" min="3" step="1" value="12"></div>
+<div class="presets" id="presets"></div>
+</div>
+<div class="res" aria-live="polite">
+<div><span>総額</span><strong id="oTotal">—</strong></div>
+<div><span>クリック数</span><strong id="oClick">—</strong></div>
+<div><span>応募数</span><strong id="oApp">—</strong></div>
+</div>
+</div>
+<p class="note" id="warn"></p>
+</div>
+</section>
+
+<style>
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:2px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line);max-width:none}
+ol.steps li::before{content:counter(s);font:900 22px/1.3 "Zen Kaku Gothic New",sans-serif;color:var(--rose)}
+ol.steps b{display:block}
+.min{background:var(--card);border-left:4px solid var(--rose);padding:12px 16px;margin-top:18px}
+</style>
+<section class="band doc">
+<div class="wrap two">
+<div>
+<h2>設定手順（AirWork）</h2>
+<ol class="steps">
+<li><div><b>請求先情報を登録する</b>有料広告の画面の上部にあります。登録するまでは、何を操作しても掲載は始まりません。</div></li>
+<li><div><b>「新しい広告を作成」を押す</b>画面左上の水色の「有料広告」を開き、右下のボタンを押します。</div></li>
+<li><div><b>求人を選ぶ</b>上部の「掲載状況」で掲載中の求人に絞り込み、出したい求人にチェックを入れて「次へ」。この時点で作成履歴が残ります（掲載は始まりません）。</div></li>
+<li><div><b>「高度な設定」を開く</b>2〜3パターンのプランが表示されますが使いません。右上の「高度な設定」を押します。</div></li>
+<li><div><b>金額と期間を決める</b>1日あたりの金額か、期間全体の総額を自由に設定します。総額の場合は期間も指定します。</div></li>
+<li><div><b>内容を確認して申し込む</b>広告内容の確認画面を経て申し込むと、ステータスが「予約中」になります。</div></li>
+</ol>
+<div class="min"><b>最低金額</b>：1日100円、最短3日（当日を含む）から。最低300円で出稿できます。</div>
+</div>
+<div>
+<h2>複数の求人をまとめて出すとき</h2>
+<p>手順3で対象の求人をすべてチェックし、総額と期間を決めれば、予算が各求人に割り振られます。ざっくり全体予算で運用したいときに便利です。</p>
+<p>ただし配分は均等になりません。人気の出やすい求人にクリックが集まり、葬儀の案件などはクリックされにくい傾向があります。</p>
+<p>掲載後は求人ごとのクリック数などが見られます。データを比べて、案件ごとの傾向をつかみます。</p>
+<h3>予算が少ないときの注意</h3>
+<p>月1万円だと応募は約2件です。多くの求人に分けると1件あたりのクリックがごくわずかになるため、まずは数件に絞るほうが比較しやすくなります。</p>
+</div>
+</div>
+</section>
+
+<style>
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:16px;margin-top:6px}
+.checks div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.checks h3{margin:0 0 6px;font-size:17px}
+.checks p{margin:0}
+footer{font-size:13px;color:var(--mute)}
+</style>
+<section class="band doc">
+<div class="wrap">
+<h2>確認事項と今後の予定</h2>
+<div class="checks">
+<div><h3>初日は満額使われない可能性</h3><p>12月9日は夕方からの開始のため、日額を使い切らず、総額が見込みより少し下がるかもしれません。</p></div>
+<div><h3>レクチャー中のテスト広告</h3><p>1日100円×1週間のテスト広告が「予約中」で残っていれば、今回と期間が重なります。不要なら停止します。</p></div>
+<div><h3>終了後の振り返り（12月20日以降）</h3><p>求人ごとのクリック数と応募数を確認し、実際の応募単価が5,400円とどれくらい違うかを見て、次の予算を決めます。</p></div>
+<div><h3>AirWork担当者から届く資料</h3><p>フローリストのアルバイト・正社員を含む採用相場と、今後のサポート窓口の連絡先がメールで届く予定です。</p></div>
+</div>
+</div>
+</section>
+
+<footer class="band"><div class="wrap">数値はすべてAirWork担当者の説明（2026年12月9日）と、それをもとにした概算です。実際の結果は掲載後のデータで確認してください。</div></footer>
+
+<script>
+{
+const dots=document.getElementById('dots');
+dots.innerHTML=Array.from({length:50},()=> '<i></i>').join('');
+const days=['水','木','金','土','日','月','火','水','木','金','土','日'];
+document.getElementById('cal').innerHTML=days.map((w,i)=>'<div class="'+(w==='土'||w==='日'?'we':'')+'"><b>'+(9+i)+'</b>'+w+'</div>').join('');
+const CPC=105,CPA=5400;
+const fmt=n=>Math.round(n).toLocaleString('ja-JP');
+const day=document.getElementById('day'),len=document.getElementById('len');
+const oT=document.getElementById('oTotal'),oC=document.getElementById('oClick'),oA=document.getElementById('oApp'),warn=document.getElementById('warn');
+const presets=[['今回 3,416円×12日',3416,12],['月1万円',333,30],['半月1万円',667,15],['4,484円×15日',4484,15],['最低 100円×3日',100,3]];
+const pBox=document.getElementById('presets');
+pBox.innerHTML=presets.map((p,i)=>'<button type="button" data-i="'+i+'">'+p[0]+'</button>').join('');
+function calc(){
+const d=Math.max(0,Number(day.value)||0),n=Math.max(0,Number(len.value)||0),t=d*n;
+oT.textContent=fmt(t)+'円';
+oC.textContent='約'+fmt(t/CPC)+'回';
+const a=t/CPA;
+oA.textContent='約'+(a<10?a.toFixed(1):fmt(a))+'件';
+const msgs=[];
+if(d&&d<100)msgs.push('日額は100円以上が必要です。');
+if(n&&n<3)msgs.push('掲載期間は最短3日です。');
+warn.textContent=msgs.join(' ');
+}
+pBox.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const p=presets[+b.dataset.i];day.value=p[1];len.value=p[2];calc();});
+day.addEventListener('input',calc);len.addEventListener('input',calc);
+calc();
+}
+</script>
+</body>
+</html>
