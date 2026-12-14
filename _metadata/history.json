@@ -176,39 +176,6 @@
     "pageUrl": "https://share.showjin.co.jp/showjin/azxjgt.html"
   },
   {
-    "id": "2026-11-09T08-44-15",
-    "brand": "sj",
-    "title": "コパン2026年10月業績分析",
-    "author": "萩原",
-    "fileName": "arq682.html",
-    "filePath": "showjin/arq682.html",
-    "createdAt": "2026-11-09",
-    "expiresAt": "2026-12-09",
-    "pageUrl": "https://share.showjin.co.jp/showjin/arq682.html"
-  },
-  {
-    "id": "2026-11-10T08-54-11",
-    "brand": "sj",
-    "title": "ジラフTLmtg資料",
-    "author": "萩原",
-    "fileName": "6ky4up.html",
-    "filePath": "showjin/6ky4up.html",
-    "createdAt": "2026-11-10",
-    "expiresAt": "2026-12-10",
-    "pageUrl": "https://share.showjin.co.jp/showjin/6ky4up.html"
-  },
-  {
-    "id": "2026-11-12T08-24-55",
-    "brand": "sj",
-    "title": "wlehaアプリインストール手順",
-    "author": "萩原",
-    "fileName": "a4sn8y.html",
-    "filePath": "showjin/a4sn8y.html",
-    "createdAt": "2026-11-12",
-    "expiresAt": "2026-12-12",
-    "pageUrl": "https://share.showjin.co.jp/showjin/a4sn8y.html"
-  },
-  {
     "id": "2026-11-16T05-05-42",
     "brand": "sj",
     "title": "ハナバッカ-ご相談のための紹介資料",
@@ -526,5 +493,16 @@
     "createdAt": "2026-12-09",
     "expiresAt": "2026-12-16",
     "pageUrl": "https://share.showjin.co.jp/copain/c9yjbl.html"
+  },
+  {
+    "id": "2026-12-14T08-50-28",
+    "brand": "sj",
+    "title": "SNS共有資料",
+    "author": "石井　愛",
+    "fileName": "77szx7.html",
+    "filePath": "showjin/77szx7.html",
+    "createdAt": "2026-12-14",
+    "expiresAt": null,
+    "pageUrl": "https://share.showjin.co.jp/showjin/77szx7.html"
   }
 ]
