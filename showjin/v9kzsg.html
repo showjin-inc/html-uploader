@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ハナバッカ 12/8打ち合わせまとめ（別紙2・2026.12）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Murecho:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --y:#FFDA1A; --ink:#1C1D1F; --bg:#FFFFFF; --soft:#F6F6F2; --line:#E4E4DE; --mute:#5D6166;
+  --ff-h:'Murecho','Hiragino Sans','Noto Sans JP',sans-serif;
+  --ff-b:'Noto Sans JP','Hiragino Sans',sans-serif;
+  --ff-e:'Outfit','Murecho',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.85 var(--ff-b);-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+
+/* logo */
+.logo{display:inline-flex;flex-direction:column;gap:6px;font:800 26px/1 var(--ff-h);letter-spacing:.04em}
+.bar{display:flex;align-items:center;width:100%}
+.bar .ring{flex:none;width:.36em;height:.36em;border:.1em solid currentColor;border-radius:50%}
+.bar .rail{flex:1;height:.1em;background:currentColor}
+.bar .dot{flex:none;width:.4em;height:.4em;border-radius:50%;background:var(--y)}
+.logo .bar{font-size:24px}
+.on-dark{color:#fff}
+.icon{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:16px;background:var(--ink);color:#fff;font:800 30px/1 var(--ff-h);position:relative;padding-bottom:12px;flex:none}
+.icon .bar{position:absolute;left:14px;right:14px;bottom:11px;font-size:18px;width:auto}
+.icon.y{background:var(--y);color:var(--ink)}
+.icon.y .bar .dot{background:#fff}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;padding:56px 0 48px}
+.hero .en{font:600 12px/1 var(--ff-e);letter-spacing:.2em;color:var(--y);margin:28px 0 10px}
+.hero h1{font:800 clamp(26px,5vw,38px)/1.35 var(--ff-h);margin:0 0 14px}
+.hero p{margin:0;color:#D9DAD6}
+.badge{display:inline-block;margin-top:20px;padding:4px 12px;border:1px solid #55585c;border-radius:99px;font-size:12px;color:#D9DAD6}
+
+/* toc */
+.toc{background:var(--soft);padding:22px 0;border-bottom:1px solid var(--line)}
+.toc ol{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px}
+.toc a{text-decoration:none;color:var(--mute)}
+.toc a:hover{color:var(--ink)}
+.toc b{font-family:var(--ff-e);color:var(--ink);margin-right:4px}
+
+/* sections */
+section{padding:52px 0;border-bottom:1px solid var(--line)}
+.sh{display:flex;align-items:center;gap:14px;margin:0 0 24px}
+.sh .no{font:600 13px/1 var(--ff-e);letter-spacing:.12em;color:var(--mute);flex:none}
+.sh h2{margin:0;font:800 clamp(21px,3.6vw,27px)/1.3 var(--ff-h);flex:none}
+.sh .rail{flex:1;min-width:30px;height:3px;border-radius:2px;background:var(--ink);position:relative;margin-right:8px}
+.sh .rail::after{content:"";position:absolute;right:-8px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:var(--y);border:3px solid var(--ink)}
+h3{font:800 18px/1.4 var(--ff-h);margin:30px 0 10px}
+p{margin:0 0 12px}
+.lead{font-size:16px}
+.big{font:800 clamp(22px,4.4vw,30px)/1.5 var(--ff-h);margin:6px 0 8px}
+.big mark{background:linear-gradient(transparent 58%,var(--y) 58%);color:inherit;padding:0 2px}
+.sub{color:var(--mute);font-size:14px}
+.tag{display:inline-block;font:600 11px/1 var(--ff-e);letter-spacing:.1em;padding:4px 8px;border-radius:4px;background:var(--y);color:var(--ink);vertical-align:2px;margin-left:6px}
+.tag.gray{background:var(--soft);color:var(--mute);border:1px solid var(--line)}
+
+.grid{display:grid;gap:14px}
+@media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:1fr 1fr}}
+.card{background:var(--soft);border-radius:14px;padding:20px 20px 16px}
+.card .en{font:600 11px/1 var(--ff-e);letter-spacing:.14em;color:var(--mute);margin-bottom:8px}
+.card h4{font:800 17px/1.4 var(--ff-h);margin:0 0 8px}
+.card p{font-size:14px;margin:0 0 6px}
+.card .num{font:600 28px/1 var(--ff-e);margin-bottom:10px}
+.card.dark{background:var(--ink);color:#fff}
+.card.dark .en{color:var(--y)}
+
+table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}
+th,td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;background:var(--soft);white-space:nowrap}
+.tbl{overflow-x:auto}
+
+ul.check{list-style:none;padding:0;margin:0 0 10px}
+ul.check li{position:relative;padding-left:22px;margin-bottom:6px}
+ul.check li::before{content:"";position:absolute;left:2px;top:.62em;width:10px;height:10px;border-radius:50%;border:2px solid var(--ink)}
+ul.ng li::before{border:none;background:none;content:"✕";top:0;font-weight:700;color:#B33}
+
+.ngwords{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.ngwords span{border:1.5px solid var(--ink);border-radius:99px;padding:3px 14px;font-weight:700;font-size:14px;text-decoration:line-through;text-decoration-color:#B33}
+
+.swatches{display:flex;flex-wrap:wrap;gap:12px}
+.sw{width:150px}
+.sw i{display:block;height:64px;border-radius:12px;border:1px solid var(--line)}
+.sw b{display:block;margin-top:6px;font-size:13px}
+.sw small{font:500 12px/1 var(--ff-e);color:var(--mute)}
+
+.logos{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.logo-box{border-radius:14px;padding:26px 30px;border:1px solid var(--line)}
+.logo-box.dark{background:var(--ink);border-color:var(--ink)}
+
+.copy{background:var(--soft);border-left:4px solid var(--y);border-radius:6px;padding:14px 16px;white-space:pre-wrap;font-size:14px;margin:8px 0 14px}
+
+.phase{display:grid;gap:0;margin:10px 0}
+.step{display:grid;grid-template-columns:90px 1fr;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.step b{font:800 15px/1.5 var(--ff-h)}
+.step:last-child{border-bottom:none}
+
+.note{font-size:13px;color:var(--mute)}
+.box{border:2px solid var(--ink);border-radius:14px;padding:18px 20px;margin:14px 0}
+.box h4{margin:0 0 8px;font:800 16px/1.4 var(--ff-h)}
+
+footer{background:var(--ink);color:#fff;padding:40px 0 48px}
+footer p{color:#B9BBB7;font-size:13px;margin:14px 0 0}
+</style>
+<style>
+.tl{position:relative;margin:10px 0 0;padding-left:26px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:3px;background:var(--ink);border-radius:2px}
+.tl .it{position:relative;padding:0 0 22px}
+.tl .it::before{content:"";position:absolute;left:-24px;top:4px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--ink)}
+.tl .it.now::before{background:var(--y)}
+.tl .it.done::before{background:var(--ink)}
+.tl .d{font:800 16px/1.4 var(--ff-h)}
+.tl .d small{font:500 12px/1 var(--ff-b);color:var(--mute);margin-left:6px}
+.tl ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.who{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:99px;background:var(--soft);border:1px solid var(--line);margin-right:4px;white-space:nowrap}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="logo on-dark"><span>ハナバッカ</span><span class="bar"><i class="ring"></i><i class="rail"></i><i class="dot"></i></span></span>
+    <div class="en">BRIEF APPENDIX 2 — MEETING 2026.12.08</div>
+    <h1>12/8 打ち合わせまとめ<br>（スケジュール）</h1>
+    <p>「インスタ運用 共有資料」の別紙2です。12月8日の打ち合わせ（萩原・石井）で決まったことを、スケジュールを中心にまとめました。</p>
+    <span class="badge">関係者限り・転送しないでください</span>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="wrap">
+    <ol>
+      <li><a href="#b1"><b>01</b>スケジュール</a></li>
+      <li><a href="#b2"><b>02</b>やること一覧</a></li>
+      <li><a href="#b3"><b>03</b>#00の撮影</a></li>
+      <li><a href="#b4"><b>04</b>取材の進め方</a></li>
+      <li><a href="#b5"><b>05</b>SNSと発信の方針</a></li>
+    </ol>
+  </div>
+</nav>
+
+<main>
+
+<section id="b1">
+  <div class="wrap">
+    <div class="sh"><span class="no">01</span><h2>スケジュール</h2><span class="rail"></span></div>
+    <div class="tl">
+      <div class="it done"><div class="d">12月8日<small>済</small></div>
+        <ul><li>打ち合わせ（萩原・石井）。#00の撮影場所と時期、取材の進め方を決めた</li></ul></div>
+      <div class="it now"><div class="d">12月中<small>準備</small></div>
+        <ul>
+          <li>撮影機材のリストを確認して、買うかどうか決める</li>
+          <li>茅ヶ崎柳島キャンプ場を予約する</li>
+          <li>椅子と焚き火台を手配する</li>
+          <li>取材ガイドを作る（人・仕事どちらに焦点を当てるか、NGワード）</li>
+          <li>運営サイトで、スケジュールや資料をまとめて管理できるようにする</li>
+        </ul></div>
+      <div class="it"><div class="d">12月21日 または 22日<small>次回の打ち合わせ</small></div>
+        <ul><li>年内最後の打ち合わせ。#00の中身と、撮影の準備を詰める</li></ul></div>
+      <div class="it"><div class="d">1月<small>撮影・声かけ</small></div>
+        <ul>
+          <li><b>#00を撮影</b>（最短で1月11日の週）／茅ヶ崎柳島キャンプ場</li>
+          <li>取材先に声をかける</li>
+        </ul></div>
+      <div class="it"><div class="d">2月<small>取材スタート</small></div>
+        <ul><li>取材を始める（依頼から公開まで3〜4週間）</li></ul></div>
+      <div class="it"><div class="d">3月上旬<small>公開（予定）</small></div>
+        <ul><li>サイト公開。日付は外にはまだ出さない</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="b2">
+  <div class="wrap">
+    <div class="sh"><span class="no">02</span><h2>やること一覧</h2><span class="rail"></span></div>
+    <div class="tbl"><table>
+      <tr><th>担当</th><th>やること</th><th>期限の目安</th></tr>
+      <tr><td><span class="who">萩原</span><span class="who">石井</span></td><td>取材ガイドをつくる：相手ごとに「人」か「仕事」のどちらに焦点を当てるかを先に決める／撮影で避ける話題（NGワード）を決める</td><td>12/21〜22の打ち合わせまで</td></tr>
+      <tr><td><span class="who">萩原</span><span class="who">石井</span></td><td>インタビューの進め方・事前に聞くことを、取材ごとに話し合って決める</td><td>取材のたび</td></tr>
+      <tr><td><span class="who">石井</span></td><td>茅ヶ崎柳島キャンプ場を予約する</td><td>12月中</td></tr>
+      <tr><td><span class="who">石井</span></td><td>椅子と焚き火台を手配する</td><td>撮影まで</td></tr>
+      <tr><td><span class="who">石井</span></td><td>提案された機材リストを見て、OKかどうか判断する</td><td>12月中</td></tr>
+      <tr><td><span class="who">萩原</span></td><td>運営サイトで、スケジュールや各種資料をまとめて管理できるようにする</td><td>1月の撮影まで</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<section id="b3">
+  <div class="wrap">
+    <div class="sh"><span class="no">03</span><h2>#00の撮影</h2><span class="rail"></span></div>
+    <div class="grid g3">
+      <div class="card"><div class="en">WHAT</div><h4>#00（はじまりの回）</h4><p>発行人 萩原 × 編集長 石井 の対談</p></div>
+      <div class="card"><div class="en">WHERE</div><h4>茅ヶ崎柳島キャンプ場</h4><p>デイキャンプ。タープを張って焚き火をする「キャンプ動画風」</p></div>
+      <div class="card"><div class="en">WHEN</div><h4>1月（最短11日の週）</h4><p>天気によっては日をずらす</p></div>
+    </div>
+    <h3>中身の方針</h3>
+    <ul class="check">
+      <li>最初に、自分たちが何者で、どんなメディアにしたいかを見せる</li>
+      <li>#00から#01へ、どう面白くつなぐかを考える</li>
+      <li>話すこと全部は決めない。「着地点」と「この話はしない」だけは決めておく</li>
+      <li>グループ会社の話をどこまでするかは、事前に決める</li>
+    </ul>
+    <h3>準備するもの</h3>
+    <ul class="check">
+      <li>カメラ（iPhoneより安いため、カメラを選定）。石井が受け取って持っていく</li>
+      <li>椅子・焚き火台</li>
+      <li>火起こしは、知り合いの方に手伝ってもらえるかもしれない</li>
+    </ul>
+    <h3>ほかに出た場所の候補</h3>
+    <p class="note">南池袋公園（YouTube目的の撮影はNGと分かり見送り）／事務所のまわりの森（雰囲気が少し暗い）／藤沢・湘南の公園やカフェ／グランピングスペース湘南 → 費用と雰囲気から、茅ヶ崎柳島キャンプ場に決定。</p>
+  </div>
+</section>
+
+<section id="b4">
+  <div class="wrap">
+    <div class="sh"><span class="no">04</span><h2>取材の進め方（決まったこと）</h2><span class="rail"></span></div>
+    <div class="grid g2">
+      <div class="box"><h4>① 焦点を先に決める</h4><p>相手ごとに「人」か「仕事」のどちらに焦点を当てるかを決め、その先の2〜3段まで話の流れを詰めておく。同じ質問のくり返しで中身がつまらなくなるのを防ぐ。</p></div>
+      <div class="box"><h4>② 事前に送るのは2〜3問だけ</h4><p>重いヒアリングシートは使わない。進行表と「こんな話を聞きたい」2〜3問、「次に紹介してくれそうな人を考えておいてください」を送る。</p></div>
+      <div class="box"><h4>③ なぜこの人に会うのか</h4><p>経歴が面白い／やっていることが面白い／前の人が紹介してくれた、など。その人を選んだ理由を毎回はっきりさせる。</p></div>
+      <div class="box"><h4>④ NGワードを決める</h4><p>撮影で避ける話題や、ネガティブな発言にならないよう、事前に決めておく。</p></div>
+    </div>
+    <h3>撮影の前後で用意する資料</h3>
+    <ul class="check">
+      <li>撮影カットリスト</li>
+      <li>二次利用（SNS・動画などに使うこと）の確認</li>
+      <li>ハナバッカの説明資料</li>
+      <li>撮影後の対応（確認・お礼など）</li>
+      <li>これらとスケジュールは、運営サイトでまとめて管理する（記事のアップはすでにできる）</li>
+    </ul>
+  </div>
+</section>
+
+<section id="b5">
+  <div class="wrap">
+    <div class="sh"><span class="no">05</span><h2>SNSと発信の方針</h2><span class="rail"></span></div>
+    <ul class="check">
+      <li><b>目標：3月までにインスタのフォロワー50人</b>（打ち合わせで話した数字）</li>
+      <li>インスタで1日に何十人もフォローすると、アカウントが止められる。大量のフォローはしない</li>
+      <li>フォロワーを買うことはしない</li>
+      <li>グループのアカウントで「同じ会社でこんなことを始めました」と発信する</li>
+      <li><b>バズるより、ファンになってもらう</b>ことを大事にする。1本だけ伸びても、次につながらなければ意味がない</li>
+    </ul>
+    <h3>参考にするもの</h3>
+    <div class="grid g3">
+      <div class="card"><h4>北欧、暮らしの道具店</h4><p>広告に頼らず、YouTubeやSNSの動画・写真でファンを増やす。ドラマやドキュメンタリー仕立て。日常の風景も入れる</p></div>
+      <div class="card"><h4>サムネイルの別撮り</h4><p>人気インフルエンサーは、サムネイルを別に撮って何枚も組み合わせている。細かい所まで作り込む</p></div>
+      <div class="card"><h4>素材を多めに撮る</h4><p>お店の全体や看板など、撮るときは要らなそうでも、編集で必要になる素材を撮っておく</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="logo on-dark"><span>ハナバッカ</span><span class="bar"><i class="ring"></i><i class="rail"></i><i class="dot"></i></span></span>
+    <p>人を辿れば、花の世界が見えてくる。<br>運営：株式会社笑人　／　お問い合わせ：編集長 石井まで<br>この資料は関係者限りです。転送・公開はご遠慮ください。（2026年12月版）</p>
+  </div>
+</footer>
+</body>
+</html>
