@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ハナバッカ インスタ運用 共有資料（2026.12）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Murecho:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --y:#FFDA1A; --ink:#1C1D1F; --bg:#FFFFFF; --soft:#F6F6F2; --line:#E4E4DE; --mute:#5D6166;
+  --ff-h:'Murecho','Hiragino Sans','Noto Sans JP',sans-serif;
+  --ff-b:'Noto Sans JP','Hiragino Sans',sans-serif;
+  --ff-e:'Outfit','Murecho',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.85 var(--ff-b);-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+
+/* logo */
+.logo{display:inline-flex;flex-direction:column;gap:6px;font:800 26px/1 var(--ff-h);letter-spacing:.04em}
+.bar{display:flex;align-items:center;width:100%}
+.bar .ring{flex:none;width:.36em;height:.36em;border:.1em solid currentColor;border-radius:50%}
+.bar .rail{flex:1;height:.1em;background:currentColor}
+.bar .dot{flex:none;width:.4em;height:.4em;border-radius:50%;background:var(--y)}
+.logo .bar{font-size:24px}
+.on-dark{color:#fff}
+.icon{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:16px;background:var(--ink);color:#fff;font:800 30px/1 var(--ff-h);position:relative;padding-bottom:12px;flex:none}
+.icon .bar{position:absolute;left:14px;right:14px;bottom:11px;font-size:18px;width:auto}
+.icon.y{background:var(--y);color:var(--ink)}
+.icon.y .bar .dot{background:#fff}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;padding:56px 0 48px}
+.hero .en{font:600 12px/1 var(--ff-e);letter-spacing:.2em;color:var(--y);margin:28px 0 10px}
+.hero h1{font:800 clamp(26px,5vw,38px)/1.35 var(--ff-h);margin:0 0 14px}
+.hero p{margin:0;color:#D9DAD6}
+.badge{display:inline-block;margin-top:20px;padding:4px 12px;border:1px solid #55585c;border-radius:99px;font-size:12px;color:#D9DAD6}
+
+/* toc */
+.toc{background:var(--soft);padding:22px 0;border-bottom:1px solid var(--line)}
+.toc ol{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px}
+.toc a{text-decoration:none;color:var(--mute)}
+.toc a:hover{color:var(--ink)}
+.toc b{font-family:var(--ff-e);color:var(--ink);margin-right:4px}
+
+/* sections */
+section{padding:52px 0;border-bottom:1px solid var(--line)}
+.sh{display:flex;align-items:center;gap:14px;margin:0 0 24px}
+.sh .no{font:600 13px/1 var(--ff-e);letter-spacing:.12em;color:var(--mute);flex:none}
+.sh h2{margin:0;font:800 clamp(21px,3.6vw,27px)/1.3 var(--ff-h);flex:none}
+.sh .rail{flex:1;min-width:30px;height:3px;border-radius:2px;background:var(--ink);position:relative;margin-right:8px}
+.sh .rail::after{content:"";position:absolute;right:-8px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:var(--y);border:3px solid var(--ink)}
+h3{font:800 18px/1.4 var(--ff-h);margin:30px 0 10px}
+p{margin:0 0 12px}
+.lead{font-size:16px}
+.big{font:800 clamp(22px,4.4vw,30px)/1.5 var(--ff-h);margin:6px 0 8px}
+.big mark{background:linear-gradient(transparent 58%,var(--y) 58%);color:inherit;padding:0 2px}
+.sub{color:var(--mute);font-size:14px}
+.tag{display:inline-block;font:600 11px/1 var(--ff-e);letter-spacing:.1em;padding:4px 8px;border-radius:4px;background:var(--y);color:var(--ink);vertical-align:2px;margin-left:6px}
+.tag.gray{background:var(--soft);color:var(--mute);border:1px solid var(--line)}
+
+.grid{display:grid;gap:14px}
+@media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:1fr 1fr}}
+.card{background:var(--soft);border-radius:14px;padding:20px 20px 16px}
+.card .en{font:600 11px/1 var(--ff-e);letter-spacing:.14em;color:var(--mute);margin-bottom:8px}
+.card h4{font:800 17px/1.4 var(--ff-h);margin:0 0 8px}
+.card p{font-size:14px;margin:0 0 6px}
+.card .num{font:600 28px/1 var(--ff-e);margin-bottom:10px}
+.card.dark{background:var(--ink);color:#fff}
+.card.dark .en{color:var(--y)}
+
+table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}
+th,td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;background:var(--soft);white-space:nowrap}
+.tbl{overflow-x:auto}
+
+ul.check{list-style:none;padding:0;margin:0 0 10px}
+ul.check li{position:relative;padding-left:22px;margin-bottom:6px}
+ul.check li::before{content:"";position:absolute;left:2px;top:.62em;width:10px;height:10px;border-radius:50%;border:2px solid var(--ink)}
+ul.ng li::before{border:none;background:none;content:"✕";top:0;font-weight:700;color:#B33}
+
+.ngwords{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.ngwords span{border:1.5px solid var(--ink);border-radius:99px;padding:3px 14px;font-weight:700;font-size:14px;text-decoration:line-through;text-decoration-color:#B33}
+
+.swatches{display:flex;flex-wrap:wrap;gap:12px}
+.sw{width:150px}
+.sw i{display:block;height:64px;border-radius:12px;border:1px solid var(--line)}
+.sw b{display:block;margin-top:6px;font-size:13px}
+.sw small{font:500 12px/1 var(--ff-e);color:var(--mute)}
+
+.logos{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.logo-box{border-radius:14px;padding:26px 30px;border:1px solid var(--line)}
+.logo-box.dark{background:var(--ink);border-color:var(--ink)}
+
+.copy{background:var(--soft);border-left:4px solid var(--y);border-radius:6px;padding:14px 16px;white-space:pre-wrap;font-size:14px;margin:8px 0 14px}
+
+.phase{display:grid;gap:0;margin:10px 0}
+.step{display:grid;grid-template-columns:90px 1fr;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.step b{font:800 15px/1.5 var(--ff-h)}
+.step:last-child{border-bottom:none}
+
+.note{font-size:13px;color:var(--mute)}
+.box{border:2px solid var(--ink);border-radius:14px;padding:18px 20px;margin:14px 0}
+.box h4{margin:0 0 8px;font:800 16px/1.4 var(--ff-h)}
+
+footer{background:var(--ink);color:#fff;padding:40px 0 48px}
+footer p{color:#B9BBB7;font-size:13px;margin:14px 0 0}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="logo on-dark"><span>ハナバッカ</span><span class="bar"><i class="ring"></i><i class="rail"></i><i class="dot"></i></span></span>
+    <div class="en">INSTAGRAM BRIEF — 2026.12</div>
+    <h1>インスタ運用を、<br>いっしょに考えて<br>ほしい人へ。</h1>
+    <p>ハナバッカがどんなメディアで、インスタで何をしたいのか。いま決まっていることと、まだ「案」のことを1枚にまとめました。</p>
+    <span class="badge">関係者限り・転送しないでください</span>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="wrap">
+    <ol>
+      <li><a href="#s1"><b>01</b>ハナバッカとは</a></li>
+      <li><a href="#s2"><b>02</b>届けたい人</a></li>
+      <li><a href="#s3"><b>03</b>インスタの役割</a></li>
+      <li><a href="#s4"><b>04</b>投稿の柱と本数</a></li>
+      <li><a href="#s5"><b>05</b>伸びる型</a></li>
+      <li><a href="#s6"><b>06</b>話し方とルール</a></li>
+      <li><a href="#s7"><b>07</b>見た目</a></li>
+      <li><a href="#s8"><b>08</b>いまの状況</a></li>
+      <li><a href="#s9"><b>09</b>投稿案の見本</a></li>
+      <li><a href="#s10"><b>10</b>スケジュール</a></li>
+      <li><a href="#s11"><b>11</b>お願いしたいこと</a></li>
+    </ol>
+  </div>
+</nav>
+
+<main>
+
+<section id="s1">
+  <div class="wrap">
+    <div class="sh"><span class="no">01</span><h2>ハナバッカとは</h2><span class="rail"></span></div>
+    <p class="big">人を辿れば、<br><mark>花の世界</mark>が見えてくる。</p>
+    <p class="sub">私たちも、まだ知らない。だから、会いに行く。</p>
+    <p class="lead">花の仕事にかかわる「人」を取材し、人のつながりを辿って花の世界を見せるWebメディアです。花屋、市場の仲卸、生産者、道具をつくる職人、鮮度を研究する人……店先からは見えない仕事に、一人ずつ会いに行きます。</p>
+    <ul class="check">
+      <li><b>求人メディアではありません。</b>仕事の紹介ではなく、その人の仕事と人生から花の世界を伝える読みものです。</li>
+      <li>編集部も花に詳しくない所から始めます。分からないことを取材していく<b>過程ごと見せる</b>のがハナバッカらしさです。</li>
+      <li>運営：株式会社笑人／編集長：石井／発行人：萩原</li>
+    </ul>
+
+    <h3>3つの企画</h3>
+    <div class="grid g3">
+      <div class="card"><div class="en">01 TRACE PEOPLE</div><h4>人を辿ってみた</h4><p>取材した人から、次の人へ。「◯人目」の番号が付く連載。</p></div>
+      <div class="card"><div class="en">02 LOOKED INTO</div><h4>調べてみた</h4><p>ひとつのテーマ（例：花の鮮度）を、何人にも聞きに回る。</p></div>
+      <div class="card"><div class="en">03 DETOUR</div><h4>寄り道してみた</h4><p>人は写さず、道具・花・変わったお店を写真で見せる。</p></div>
+    </div>
+    <p class="note" style="margin-top:10px">4本目の候補に「対談」（つながっている2人が話す）を温めています。</p>
+  </div>
+</section>
+
+<section id="s2">
+  <div class="wrap">
+    <div class="sh"><span class="no">02</span><h2>届けたい人</h2><span class="rail"></span></div>
+    <p class="lead">いちばん届けたいのは<b>「花を仕事にしたい人」</b>。まずは興味を持ってもらうことが目標です。花に詳しくない人にも届くよう、「人」を入口にします。</p>
+    <div class="grid g4">
+      <div class="card"><h4>進路を考えている学生</h4><p>10代後半〜20代前半</p></div>
+      <div class="card"><h4>花の仕事に転職したい社会人</h4><p>20〜30代</p></div>
+      <div class="card"><h4>子育て後に始めてみたい人</h4><p>30〜50代</p></div>
+      <div class="card"><h4>すでに花の仕事をしている人</h4><p>ほかの仕事のことも知りたい</p></div>
+    </div>
+
+    <h3>代表の1人（ペルソナ）<span class="tag">案</span></h3>
+    <div class="card dark">
+      <div class="en">PERSONA</div>
+      <h4>ミホさん（仮）・27歳・会社員（事務）</h4>
+      <p>平日は会社と家の往復。インスタは夜、布団の中で見る。花は月に1回スーパーで買うくらい。花の仕事に少しあこがれはあるけれど、中身はまったく知らない。</p>
+      <p>ハナバッカを見て「え、そんな仕事あるの？面白そう」→ 保存して、友だちに送る。</p>
+    </div>
+
+    <h3>見て感じてほしいこと：「面白い、面白そう」</h3>
+    <ul class="check">
+      <li>その<b>人</b>が面白い（生き方・こだわり・人柄）</li>
+      <li><b>仕事の中身</b>が面白い（「そんなことしてるの？」）</li>
+      <li><b>つながり</b>が面白い（1本の花に、これだけの人がかかわっている）</li>
+      <li><b>編集部が知っていく様子</b>が面白い</li>
+    </ul>
+  </div>
+</section>
+
+<section id="s3">
+  <div class="wrap">
+    <div class="sh"><span class="no">03</span><h2>インスタの役割</h2><span class="rail"></span></div>
+    <p class="big" style="font-size:clamp(19px,3.6vw,24px)">花を知らない編集部が、花の仕事の人に会いに行く。<br>その途中を、ぜんぶ見せる。<span class="tag">案</span></p>
+    <p class="sub">記事はサイトで、インスタは「取材の途中・裏側」を見せる場所です。</p>
+
+    <h3>媒体ごとの役割</h3>
+    <div class="tbl"><table>
+      <tr><th>媒体</th><th>役割</th></tr>
+      <tr><td>サイト</td><td>記事（読みもの）。つながりマップ、カメラロール</td></tr>
+      <tr><td><b>インスタ</b></td><td><b>取材の裏側、記事に入らなかった話</b>。DMでの問い合わせ窓口も兼ねる</td></tr>
+      <tr><td>YouTube</td><td>現場の音と声を見る（取材動画約20〜25分・ショート）</td></tr>
+      <tr><td>Spotify</td><td>現場の音と声を聴く（ラジオ）</td></tr>
+      <tr><td>X</td><td>編集部のつぶやき（取材の合間のひとこと）</td></tr>
+      <tr><td>LINE</td><td>新着記事のお知らせ（週1回程度）・問い合わせ（開設準備中）</td></tr>
+    </table></div>
+
+    <h3>プロフィール<span class="tag">案</span></h3>
+    <p class="note">名前の欄</p>
+    <div class="copy">ハナバッカ｜花の仕事の人を訪ねる</div>
+    <p class="note">自己紹介文</p>
+    <div class="copy">花の仕事にかかわる人を訪ねるWebメディア。
+人を辿れば、花の世界が見えてくる。
+私たちも、まだ知らない。だから、会いに行く。
+▶ 取材の裏側と、記事に入らなかった話
+▶ まもなく公開</div>
+  </div>
+</section>
+
+<section id="s4">
+  <div class="wrap">
+    <div class="sh"><span class="no">04</span><h2>投稿の柱と本数</h2><span class="rail"></span></div>
+    <p><span class="tag">案</span> 週3本（リール2本・カルーセル1本）＋ストーリーズは平日ほぼ毎日（アンケート・質問箱・投稿のシェア）。</p>
+    <div class="grid g4">
+      <div class="card"><div class="num">01</div><h4>え、知ってた？</h4><p class="note">リール</p><p>編集部の知らないことを「問い」で出す。答えは取材のあとに「答え合わせ編」で。</p></div>
+      <div class="card"><div class="num">02</div><h4>会いに行く道のり</h4><p class="note">カルーセル</p><p>声かけ・準備・取材の裏側を「その1、その2…」と続ける。日付を出さないカウントダウンも兼ねる。</p></div>
+      <div class="card"><div class="num">03</div><h4>寄り道してみた</h4><p class="note">写真カルーセル</p><p>人は写さず、道具・花・お店の1コマ。確かめた事実だけを書く。</p></div>
+      <div class="card"><div class="num">04</div><h4>その人のひと言</h4><p class="note">カルーセル</p><p>取材後の主力。取材前は「これから会いに行く人」の予告（了承をもらった人だけ）。</p></div>
+    </div>
+    <h3>比率</h3>
+    <div class="tbl"><table>
+      <tr><th>時期</th><th>01 知ってた？</th><th>02 道のり</th><th>03 寄り道</th><th>04 ひと言</th></tr>
+      <tr><td>12〜1月（取材前）</td><td>40%</td><td>30%</td><td>30%</td><td>0%（予告は02で）</td></tr>
+      <tr><td>2月〜（取材後）</td><td>20%</td><td>20%</td><td>20%</td><td>40%</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<section id="s5">
+  <div class="wrap">
+    <div class="sh"><span class="no">05</span><h2>まねしたい「伸びる型」</h2><span class="rail"></span></div>
+    <p>いまのインスタは「送信（シェア）」「視聴時間」「保存」が評価されやすく、リールは最初の3秒が勝負と言われています。そこから、ハナバッカが使える型を3つに絞りました。</p>
+    <div class="grid g3">
+      <div class="card"><div class="en">TYPE 1 / REEL</div><h4>「え、知ってた？」3秒フック</h4><p>1カット目に問いのテロップ。スマホ＋三脚で撮れる。詳しくない人が撮ること自体が強み。</p></div>
+      <div class="card"><div class="en">TYPE 2 / CAROUSEL</div><h4>その人のひと言</h4><p>1枚目は写真＋本人の言葉だけ。2枚目以降で短い物語。取材後の主力。</p></div>
+      <div class="card"><div class="en">TYPE 3 / CAROUSEL</div><h4>取材までの道のり</h4><p>裏側を番号つきで続ける。最後の1枚で「次回は◯◯へ」と予告。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="s6">
+  <div class="wrap">
+    <div class="sh"><span class="no">06</span><h2>話し方とルール</h2><span class="rail"></span></div>
+    <h3>話し方</h3>
+    <ul class="check">
+      <li>基本は<b>静かで詩的</b>。短い句を読点で区切って言い切る（例：「この花の、うしろに、人がいる。」）</li>
+      <li>編集部の気づきや取材の裏側では、ときどき<b>「え、そうなの？」と砕けたひと言</b>を混ぜる</li>
+      <li>花の知識を自慢しない。<b>主役は人</b>。花を知らない人が「へえ」と止まる一言から始める</li>
+      <li>キャプションは150〜300字。最初の1行は問いか結論。ハッシュタグは8個<span class="tag">案</span></li>
+    </ul>
+
+    <h3>使わない言葉</h3>
+    <div class="ngwords"><span>花業界</span><span>求人</span><span>募集</span><span>人手不足</span><span>業界の裏側</span><span>暴露</span><span>バトン</span></div>
+
+    <h3>守ること</h3>
+    <ul class="check ng">
+      <li><b>聞いていないこと・確かめていない数字は書かない。</b>取材前の投稿は「問い」で止める</li>
+      <li><b>公開日の具体的な日付は出さない</b>（ずれる可能性があるため）。「まもなく公開」と書く</li>
+      <li>ハッシュタグ #花業界・#花き業界 は使わない</li>
+      <li>求人メディアに見えるアカウントからはシェアしない</li>
+      <li>AIで作った人物画像は、これからの投稿では使わない。人を写すのは了承をもらった本人だけ<span class="tag">案</span></li>
+      <li>店名・人名・顔を出すときは、必ず事前に本人の了承をとる</li>
+    </ul>
+  </div>
+</section>
+
+<section id="s7">
+  <div class="wrap">
+    <div class="sh"><span class="no">07</span><h2>見た目</h2><span class="rail"></span></div>
+    <h3>ロゴ（決定）</h3>
+    <div class="logos">
+      <div class="logo-box"><span class="logo"><span>ハナバッカ</span><span class="bar"><i class="ring"></i><i class="rail"></i><i class="dot"></i></span></span></div>
+      <div class="logo-box dark"><span class="logo on-dark"><span>ハナバッカ</span><span class="bar"><i class="ring"></i><i class="rail"></i><i class="dot"></i></span></span></div>
+      <span class="icon">ハ<span class="bar"><i class="ring"></i><i class="rail"></i><i class="dot"></i></span></span>
+      <span class="icon y">ハ<span class="bar"><i class="ring"></i><i class="rail"></i><i class="dot"></i></span></span>
+    </div>
+    <p class="note" style="margin-top:12px">文字は Murecho の極太。下の「○―●」は道すじ。黄色は右端の●だけ。インスタのアイコンは黄地の方です。</p>
+
+    <h3>色<span class="tag gray">仮採用</span></h3>
+    <div class="swatches">
+      <div class="sw"><i style="background:#FFDA1A"></i><b>ブランド黄</b><small>#FFDA1A</small></div>
+      <div class="sw"><i style="background:#1C1D1F"></i><b>墨</b><small>#1C1D1F</small></div>
+      <div class="sw"><i style="background:#FFFFFF"></i><b>白</b><small>#FFFFFF</small></div>
+      <div class="sw"><i style="background:#F6F6F2"></i><b>生成り</b><small>#F6F6F2</small></div>
+    </div>
+
+    <h3>フォント<span class="tag gray">仮採用</span></h3>
+    <div class="tbl"><table>
+      <tr><th>見出し</th><td style="font-family:var(--ff-h);font-weight:800">Murecho　人を辿れば、花の世界が見えてくる。</td></tr>
+      <tr><th>本文</th><td>Noto Sans JP　花の仕事にかかわる人を訪ねるWebメディア。</td></tr>
+      <tr><th>英字</th><td style="font-family:var(--ff-e);font-weight:600;letter-spacing:.12em">Outfit　TRACE PEOPLE / LOOKED INTO / DETOUR</td></tr>
+    </table></div>
+
+    <h3>インスタ投稿のトーン</h3>
+    <p>黒地×白文字×黄の差し色が基本。太いゴシックに黄色の帯、○―●の線を繰り返し使う。白地のときは方眼の背景。Canvaのテンプレはこれから作ります。</p>
+  </div>
+</section>
+
+<section id="s8">
+  <div class="wrap">
+    <div class="sh"><span class="no">08</span><h2>いまの状況（12月時点）</h2><span class="rail"></span></div>
+    <div class="grid g3">
+      <div class="card"><div class="en">ACCOUNT</div><h4>@hanabacca_official</h4><p>表示名「ハナバッカ」</p></div>
+      <div class="card"><div class="en">POSTS</div><h4>リール4本</h4><p>COMING SOONのティザー（AI制作）</p></div>
+      <div class="card"><div class="en">FOLLOWERS</div><h4>ほぼゼロから</h4><p>公開前に少しずつ増やしたい</p></div>
+    </div>
+    <h3>これまでのティザー（古い順）</h3>
+    <ol>
+      <li>だから、会いに行く。</li>
+      <li>人を辿れば、花の世界が見えてくる。</li>
+      <li>この花の、うしろに、人がいる。</li>
+      <li>花の世界が見えてくる。</li>
+    </ol>
+    <h3>公開前のフォロワー集め<span class="tag">案</span></h3>
+    <ul class="check">
+      <li>最初の50人は、知り合いの個人アカウントと、グループのアカウントからの紹介で</li>
+      <li>会いに行きたい花屋さん・生産者さんを先にフォローし、本気のコメントで応援する</li>
+      <li>1月からは、取材の了承をもらえた相手と「共同投稿」</li>
+      <li>公開日までの目標：フォロワー300人・保存数を毎週見て伸びた型を増やす</li>
+    </ul>
+  </div>
+</section>
+
+<section id="s9">
+  <div class="wrap">
+    <div class="sh"><span class="no">09</span><h2>投稿案の見本</h2><span class="rail"></span></div>
+    <p><b>リール「この花、何人の手を通ってきた？」</b>（約19秒・花屋で一輪買えば撮れる）</p>
+    <div class="tbl"><table>
+      <tr><th>#</th><th>秒</th><th>映すもの</th><th>テロップ</th></tr>
+      <tr><td>1</td><td>0–3</td><td>一輪の花を手で持つアップ（顔は映さない）</td><td>この花、何人の手を通ってきた？</td></tr>
+      <tr><td>2</td><td>3–5</td><td>包装紙や輪ゴムをほどく手元</td><td>育てた人？</td></tr>
+      <tr><td>3</td><td>5–7</td><td>茎の切り口のアップ</td><td>運んだ人？</td></tr>
+      <tr><td>4</td><td>7–9</td><td>花を指でくるっと回す</td><td>束ねた人？</td></tr>
+      <tr><td>5</td><td>9–12</td><td>花をテーブルにそっと置く</td><td>…私たちも、知らない。</td></tr>
+      <tr><td>6</td><td>12–16</td><td>置いた花へ、ゆっくり寄る</td><td>だから、会いに行く。</td></tr>
+      <tr><td>7</td><td>16–19</td><td>黒地にロゴと○―●</td><td>ハナバッカ　まもなく公開</td></tr>
+    </table></div>
+    <div class="copy">この花、何人の手を通ってきたんだろう。
+
+育てた人。運んだ人。束ねて手渡した人。
+たぶん、もっといる。
+でも、私たちはまだ知らない。
+
+だから、会いに行きます。
+花の仕事にかかわる人を訪ねるWebメディア「ハナバッカ」。
+答え合わせは、取材のあとで。
+
+まもなく公開です。
+何人だと思いますか？コメントで教えてください。</div>
+    <p class="note">#ハナバッカ #花の仕事 #花屋さん #フローリスト #花農家 #花のある暮らし #花好きな人と繋がりたい #Webメディア</p>
+  </div>
+</section>
+
+<section id="s10">
+  <div class="wrap">
+    <div class="sh"><span class="no">10</span><h2>スケジュール</h2><span class="rail"></span></div>
+    <div class="phase">
+      <div class="step"><b>12月</b><div>方針づくり（この資料）。ティザーを週3本ペースで</div></div>
+      <div class="step"><b>1月</b><div>取材先に声かけ。「会いに行く道のり」の投稿が始まる</div></div>
+      <div class="step"><b>2月</b><div>取材スタート（依頼から公開まで3〜4週間）。「その人のひと言」へ</div></div>
+      <div class="step"><b>3月上旬</b><div>サイト公開（予定・日付は外に出さない）。1回の取材を、記事・YouTube・ショート・Spotify・インスタ・X・LINEに展開</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="s11">
+  <div class="wrap">
+    <div class="sh"><span class="no">11</span><h2>お願いしたいこと（ご相談）</h2><span class="rail"></span></div>
+    <p class="lead">いまは編集長の石井が、企画・撮影・制作・投稿まで一人で回しています（週5時間以上を確保）。次のうち、どこを手伝っていただけそうか、ご相談させてください。</p>
+    <div class="grid g2">
+      <div class="box"><h4>A　リールの撮影・編集</h4><p>スマホで撮った素材を、CapCutでテロップ入りのリールに。</p></div>
+      <div class="box"><h4>B　カルーセルの制作</h4><p>Canvaのテンプレづくりと、毎週の画像制作。</p></div>
+      <div class="box"><h4>C　投稿・ストーリーズの運用</h4><p>予約投稿、ストーリーズ、コメントへの返信。</p></div>
+      <div class="box"><h4>D　週1回の振り返り</h4><p>インサイトを見て、伸びた理由と次に変えることを1つ決める。</p></div>
+    </div>
+    <p>そのほか、「こうしたら伸びるのでは」というご意見も歓迎です。</p>
+    <p class="note">※「案」と書いた所はまだ決まっていません。ご意見をもとに変わることがあります。</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="logo on-dark"><span>ハナバッカ</span><span class="bar"><i class="ring"></i><i class="rail"></i><i class="dot"></i></span></span>
+    <p>人を辿れば、花の世界が見えてくる。<br>運営：株式会社笑人　／　お問い合わせ：編集長 石井まで<br>この資料は関係者限りです。転送・公開はご遠慮ください。（2026年12月版）</p>
+  </div>
+</footer>
+
+</body>
+</html>
