@@ -570,5 +570,16 @@
     "createdAt": "2026-12-15",
     "expiresAt": "2027-01-14",
     "pageUrl": "https://share.showjin.co.jp/showjin/vvelhr.html"
+  },
+  {
+    "id": "2026-12-15T08-01-00",
+    "brand": "sj",
+    "title": "ジラフ求人",
+    "author": "石井　愛",
+    "fileName": "81ri95.html",
+    "filePath": "showjin/81ri95.html",
+    "createdAt": "2026-12-15",
+    "expiresAt": null,
+    "pageUrl": "https://share.showjin.co.jp/showjin/81ri95.html"
   }
 ]
