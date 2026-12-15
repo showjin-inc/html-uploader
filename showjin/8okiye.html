@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>giraflower Indeed求人掲載の効果検証（GA4）</title>
+<style>
+:root{--ink:#1f2933;--muted:#6b7280;--line:#e5e7eb;--bg:#f8faf7;--accent:#3f7d4e;--down:#c2410c;--up:#15803d;--hl:#fff7e6;--post:#e8f1fb}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+.wrap{max-width:920px;margin:0 auto;padding:32px 20px 56px}
+header{border-bottom:3px solid var(--accent);padding-bottom:14px;margin-bottom:24px}
+h1{font-size:22px;margin:0 0 4px}
+.meta{color:var(--muted);font-size:13px}
+h2{font-size:17px;margin:34px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:15px;margin:22px 0 8px}
+.box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.box p{margin:0 0 8px}.box p:last-child{margin:0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{background:#eef4ef;font-weight:600;font-size:12.5px}
+tr.post td{background:var(--post);font-weight:600}
+tr.hl td{background:var(--hl)}
+.scroll{overflow-x:auto}
+ul{margin:8px 0;padding-left:22px}li{margin:4px 0}
+.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-right:6px;vertical-align:2px}
+.fact{background:#e0f2e9;color:#166534}.hypo{background:#fff1d6;color:#92400e}.warn{background:#fde2e1;color:#991b1b}
+.note{font-size:13px;color:var(--muted)}
+.down{color:var(--down);font-weight:600}.up{color:var(--up);font-weight:600}
+.legend{font-size:12px;color:var(--muted);margin:6px 0}
+.legend span{display:inline-block;width:12px;height:12px;vertical-align:-2px;margin:0 4px 0 10px;border:1px solid #cbd5e1}
+footer{margin-top:36px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>giraflower Indeed求人掲載の効果検証</h1>
+<div class="meta">対象サイト：giraflower.com ／ データ元：Google アナリティクス 4（giraflower - GA4）・Search Console 連携レポート ／ 取得日：2026/12/15<br>
+Indeed掲載期間（依頼者情報・未照合）：① 2026/11/6（金）〜11/12（木） ② 2026/12/7（月）〜12/13（日）</div>
+</header>
+
+<h2>結論</h2>
+<div class="box">
+<p><span class="tag fact">事実</span><b>サイトのアクセスデータからは、Indeed掲載の効果は確認できませんでした。</b>2回とも、Indeed からの流入（参照元 indeed）は <b>0件</b>です。</p>
+<p><span class="tag fact">事実</span>掲載①の週は採用ページ（/recruit/）の閲覧が 12→33 に増えましたが、同時期（11/2頃）にサイトのリニューアルで旧採用ページ（/jobmatching/）から移行しており、掲載効果と切り分けできません。掲載②の週は /recruit/ が 75→25 と減少しました。</p>
+<p><span class="tag fact">事実</span>採用応募の完了（/recruit/entry/thanks/）は <b>キーイベントとして計測されていません</b>。現在のキーイベントはお問い合わせ完了（/contact/thanks/）のみで、サイト経由の応募数をGA4で追えない状態です。</p>
+<p><span class="tag hypo">見解</span>Indeedは「直接応募」で完結するため、効果はサイトではなく <b>Indeed管理画面の数値（表示回数・クリック数・応募数）</b> で評価するのが正しい方法です。サイト側は「社名検索・採用ページ閲覧の増加」という間接効果しか見えません。</p>
+</div>
+
+<h2>11週間の推移（掲載週を色付け）</h2>
+<div class="legend"><span style="background:var(--post)"></span>Indeed掲載を含む週</div>
+<div class="scroll">
+<table>
+<thead><tr><th>週（月〜日）</th><th>セッション</th><th>Direct</th><th>自然検索</th><th>参照</th><th>AI</th><th>エンゲージメント率</th><th>キーイベント</th></tr></thead>
+<tbody>
+<tr><td>9/28〜10/4</td><td>51</td><td>19</td><td>28</td><td>2</td><td>2</td><td>54.9%</td><td>0</td></tr>
+<tr><td>10/5〜10/11</td><td>78</td><td>25</td><td>44</td><td>7</td><td>0</td><td>39.7%</td><td>0</td></tr>
+<tr><td>10/12〜10/18</td><td>54</td><td>24</td><td>27</td><td>3</td><td>0</td><td>31.5%</td><td>0</td></tr>
+<tr><td>10/19〜10/25</td><td>51</td><td>19</td><td>28</td><td>2</td><td>1</td><td>43.1%</td><td>0</td></tr>
+<tr><td>10/26〜11/1</td><td>53</td><td>8</td><td>42</td><td>2</td><td>1</td><td>50.9%</td><td>0</td></tr>
+<tr class="post"><td>11/2〜11/8（リニューアル・掲載①開始）</td><td>103</td><td>54</td><td>36</td><td>10</td><td>3</td><td>53.4%</td><td>0</td></tr>
+<tr class="post"><td>11/9〜11/15（掲載①終了）</td><td>113</td><td>70</td><td>34</td><td>4</td><td>4</td><td>34.5%</td><td>0</td></tr>
+<tr><td>11/16〜11/22</td><td>89</td><td>49</td><td>35</td><td>3</td><td>2</td><td>49.4%</td><td>3</td></tr>
+<tr><td>11/23〜11/29</td><td>116</td><td>75</td><td>37</td><td>4</td><td>0</td><td>36.2%</td><td>0</td></tr>
+<tr class="hl"><td>11/30〜12/6（掲載②の前週）</td><td>182</td><td>97</td><td>78</td><td>6</td><td>2</td><td>44.5%</td><td>0</td></tr>
+<tr class="post"><td>12/7〜12/13（掲載②）</td><td>95</td><td>65</td><td>27</td><td>3</td><td>0</td><td>39.0%</td><td>0</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">自然検索は Google・Yahoo!・Bing 等の合計。「参照」は他サイトからのリンク。Indeed は全期間で参照元に出現していません。</p>
+
+<h2>掲載①：11/6〜11/12（前後7日比較）</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>期間</th><th>セッション</th><th>Direct</th><th>Google</th><th>Yahoo!</th><th>Bing</th><th>Indeed</th><th>/recruit/ 閲覧</th><th>応募フォーム閲覧</th><th>社名検索クリック</th></tr></thead>
+<tbody>
+<tr><td>前 10/30〜11/5</td><td>85</td><td>42</td><td>23</td><td>4</td><td>3</td><td>0</td><td>12（旧採用ページ 14）</td><td>4</td><td>4</td></tr>
+<tr class="post"><td>掲載中 11/6〜11/12</td><td>94</td><td>44</td><td>34</td><td>6</td><td>0</td><td>0</td><td>33（旧 2）</td><td>5</td><td>3</td></tr>
+<tr><td>後 11/13〜11/19</td><td>113</td><td>73</td><td>22</td><td>8</td><td>6</td><td>0</td><td>28</td><td>1</td><td>9</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li><span class="tag fact">事実</span>採用関連ページ合計（/recruit/・応募フォーム・旧 /jobmatching/ 系）は 前31 → 掲載中40 → 後29。掲載中に約3割増えたが、件数が小さく誤差の範囲を出ない。</li>
+<li><span class="tag fact">事実</span>社名「ジラフラワー」のGoogle検索は 表示 5 → 11 → 20、クリック 4 → 3 → 9。掲載後の週に増えている。</li>
+<li><span class="tag fact">事実</span>応募完了ページ（/recruit/entry/thanks/）の閲覧は前の期間に1回のみ。掲載中・後は0回。</li>
+<li><span class="tag warn">注意</span>後の週の Direct 73 には、存在しない旧URL「/ジラフラワーへようこそ/お仕事までの流れ/」への閲覧 32回（32人・滞在0秒）が含まれる。滞在0秒・全員1回のみで、機械的なアクセスの可能性が高い。</li>
+<li><span class="tag warn">注意</span>11/2頃にサイトをリニューアルしており、URL構成・計測条件が掲載①と同時に変わっている。前後の単純比較はできない。</li>
+<li><span class="tag hypo">仮説</span>掲載後の社名検索の増加は、Indeedで社名を知った人が検索した遅れた効果の可能性がある。ただし1週分のみで、根拠は弱い。</li>
+</ul>
+
+<h2>掲載②：12/7〜12/13（前後比較）</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>期間</th><th>セッション</th><th>Direct</th><th>Google</th><th>Yahoo!</th><th>Bing</th><th>Indeed</th><th>/recruit/ 閲覧</th><th>求人詳細 閲覧</th><th>応募フォーム閲覧</th><th>社名検索クリック</th></tr></thead>
+<tbody>
+<tr><td>前 11/30〜12/6</td><td>182</td><td>97</td><td>57</td><td>16</td><td>4</td><td>0</td><td>75</td><td>4</td><td>4</td><td>11</td></tr>
+<tr class="post"><td>掲載中 12/7〜12/13</td><td>95</td><td>65</td><td>24</td><td>2</td><td>1</td><td>0</td><td>25</td><td>8</td><td>1</td><td>3</td></tr>
+<tr><td>後 12/14（1日のみ）</td><td>11</td><td>6</td><td colspan="3">自然検索 計4</td><td>未取得</td><td>2</td><td>0</td><td>0</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li><span class="tag fact">事実</span>掲載中の週はセッション・採用ページ閲覧・社名検索のいずれも前週より減少。</li>
+<li><span class="tag fact">事実</span>求人詳細ページ（/recruit/jobs/1〜5）の閲覧は 4 → 8 と増えたが、各ページ1〜3回で、滞在は約5秒。</li>
+<li><span class="tag fact">事実</span>前週（11/30〜12/6）は11週の中で突出して多い週で、原因は未特定。掲載②の効果判定の比較対象としては不適切。11月の平均的な週（約100〜115セッション、/recruit/ 25〜33）と比べると、掲載中の週は「平常並み」。</li>
+<li><span class="tag warn">注意</span>掲載後の期間はまだ1日分しかなく、Search Console は約2日遅れで反映されるため、判定は早い。</li>
+</ul>
+
+<h2>なぜサイトで効果が見えないのか</h2>
+<ul>
+<li><span class="tag fact">事実</span>Indeedの直接応募はIndeed内で完結するため、求職者がサイトに来ない。サイトの数字に効果が出ないのは自然。</li>
+<li><span class="tag fact">事実</span>サイト経由の応募完了がキーイベント未設定のため、「サイトから何件応募が来たか」もGA4の成果としては集計されていない。</li>
+<li><span class="tag fact">事実</span>サイトの訪問数は週50〜180件と少なく、1週間単位の増減は偶然の揺れが大きい。</li>
+</ul>
+
+<h2>次にやるべきこと</h2>
+<ul>
+<li><b>Indeed管理画面の数値を取得する</b>：掲載①②それぞれの 表示回数・クリック数・応募数・応募単価（有料掲載の場合）。これが効果検証の本体。</li>
+<li><b>応募完了をキーイベントに設定する</b>：/recruit/entry/thanks/ の閲覧（または応募送信イベント）をGA4のキーイベントにする。サイト経由の応募数が毎週見えるようになる。</li>
+<li><b>Indeed求人原稿のリンクにUTMを付ける</b>：原稿内にサイトURLを載せる場合は ?utm_source=indeed&amp;utm_medium=job_ad を付け、Indeed経由の訪問を区別できるようにする。</li>
+<li><b>実際の応募数と照合する</b>：掲載期間ごとの応募件数（Indeed・サイト・電話等）を記録し、サイト指標と並べる。</li>
+<li><b>旧URLの404を確認する</b>：「/ジラフラワーへようこそ/お仕事までの流れ/」は現在「ページが見つかりません」。外部にリンクが残っている場合は /recruit/ へ転送を設定する。</li>
+</ul>
+
+<h2>未確認事項</h2>
+<ul>
+<li>Indeed掲載期間は依頼者からの情報で、Indeed管理画面とは未照合。</li>
+<li>Indeed管理画面の数値（表示・クリック・応募）は未取得。</li>
+<li>11/30〜12/6 の急増の原因は未特定。</li>
+<li>旧URL閲覧32回の発生元（ボットか外部リンクか）は未特定。</li>
+<li>日別の内訳は未取得（週・7日単位で集計）。</li>
+</ul>
+
+<footer>作成：Claude ／ データ取得：2026/12/15 GA4画面より ／ ブランド：ジラフラワー</footer>
+</div>
+</body>
+</html>
