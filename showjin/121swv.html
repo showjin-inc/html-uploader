@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>giraflower.com アクセス解析 週次比較（2026/12/7〜12/13）</title>
+<style>
+  :root{--ink:#1f2933;--muted:#6b7280;--line:#e5e7eb;--bg:#f8faf7;--accent:#3f7d4e;--down:#c2410c;--up:#15803d;--hl:#fff7e6}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+  .wrap{max-width:880px;margin:0 auto;padding:32px 20px 56px}
+  header{border-bottom:3px solid var(--accent);padding-bottom:14px;margin-bottom:24px}
+  h1{font-size:22px;margin:0 0 4px}
+  .meta{color:var(--muted);font-size:13px}
+  h2{font-size:17px;margin:32px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+  .conclusion{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+  .conclusion p{margin:0}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:16px}
+  .kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .kpi .label{font-size:12px;color:var(--muted)}
+  .kpi .val{font-size:26px;font-weight:700}
+  .kpi .cmp{font-size:13px;color:var(--muted)}
+  .down{color:var(--down);font-weight:600}
+  .up{color:var(--up);font-weight:600}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+  th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+  th:first-child,td:first-child{text-align:left}
+  thead th{background:#eef4ef;font-weight:600;font-size:13px}
+  tr.hl td{background:var(--hl);font-weight:600}
+  .scroll{overflow-x:auto}
+  ul{margin:8px 0;padding-left:22px}
+  li{margin:4px 0}
+  .tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-right:6px;vertical-align:2px}
+  .fact{background:#e0f2e9;color:#166534}
+  .hypo{background:#fff1d6;color:#92400e}
+  .warn{background:#fde2e1;color:#991b1b}
+  .note{font-size:13px;color:var(--muted)}
+  footer{margin-top:36px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>giraflower.com アクセス解析 週次比較</h1>
+  <div class="meta">対象：先週 2026/12/7（月）〜12/13（日） ／ 比較：前週 2026/11/30（月）〜12/6（日）<br>データ元：Google アナリティクス 4（giraflower - GA4）・Search Console 連携レポート ／ 取得日：2026/12/15</div>
+</header>
+
+<h2>結論</h2>
+<div class="conclusion">
+  <p><span class="tag fact">事実</span>先週のセッションは <b>95</b>（前週 182、<span class="down">−48%</span>）。ただし4週並べると<b>前週だけが突出</b>しており、先週は11月の水準に戻ったと見るのが妥当です。</p>
+  <p style="margin-top:8px"><span class="tag fact">事実</span>減少の中心は<b>自然検索（78→27）</b>と <b>/recruit/・/company/</b> の閲覧。社名「ジラフラワー」の検索が大きく減っています。</p>
+  <p style="margin-top:8px"><span class="tag warn">要確認</span>キーイベント（成果）は両週とも <b>0件</b>。11/16〜22週の3件以降、記録がありません。</p>
+</div>
+
+<div class="kpis">
+  <div class="kpi"><div class="label">セッション</div><div class="val">95</div><div class="cmp">前週 182 <span class="down">−47.8%</span></div></div>
+  <div class="kpi"><div class="label">アクティブユーザー</div><div class="val">86</div><div class="cmp">前週 146 <span class="down">−41.1%</span></div></div>
+  <div class="kpi"><div class="label">表示回数（PV）</div><div class="val">133</div><div class="cmp">前週 295 <span class="down">−54.9%</span></div></div>
+  <div class="kpi"><div class="label">エンゲージメント率</div><div class="val">38.9%</div><div class="cmp">前週 44.5%</div></div>
+  <div class="kpi"><div class="label">平均エンゲージメント時間</div><div class="val">22秒</div><div class="cmp">前週 36秒</div></div>
+  <div class="kpi"><div class="label">キーイベント</div><div class="val">0</div><div class="cmp">前週 0</div></div>
+</div>
+
+<h2>4週間のセッション推移（チャネル別）</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>週</th><th>合計</th><th>Direct</th><th>Organic Search</th><th>Referral</th><th>AI Assistant</th></tr></thead>
+  <tbody>
+    <tr><td>11/16〜11/22</td><td>89</td><td>49</td><td>35</td><td>3</td><td>2</td></tr>
+    <tr><td>11/23〜11/29</td><td>116</td><td>75</td><td>37</td><td>4</td><td>0</td></tr>
+    <tr class="hl"><td>11/30〜12/6（前週）</td><td>182</td><td>97</td><td>78</td><td>6</td><td>2</td></tr>
+    <tr class="hl"><td>12/7〜12/13（先週）</td><td>95</td><td>65</td><td>27</td><td>3</td><td>0</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">先週の Organic Search 27 は4週の中で最少。Direct は前週比 −33% だが11月の水準内。</p>
+
+<h2>チャネル別の詳細（先週 vs 前週）</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>チャネル</th><th>セッション</th><th>増減</th><th>エンゲージメント率</th><th>平均エンゲージメント時間</th></tr></thead>
+  <tbody>
+    <tr><td>Direct</td><td>65 ← 97</td><td class="down">−33.0%</td><td>24.6% ← 27.8%</td><td>5秒 ← 9秒</td></tr>
+    <tr><td>Organic Search</td><td>27 ← 78</td><td class="down">−65.4%</td><td>70.4% ← 64.1%</td><td>58秒 ← 1分02秒</td></tr>
+    <tr><td>Referral</td><td>3 ← 6</td><td class="down">−50.0%</td><td>66.7% ← 50.0%</td><td>1分08秒 ← 1分16秒</td></tr>
+    <tr><td>AI Assistant</td><td>0 ← 2</td><td class="down">−100%</td><td>— ← 50.0%</td><td>— ← 3分16秒</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">自然検索流入は質（エンゲージメント率）が高く、量だけが落ちている。Direct はエンゲージメント率が低い（滞在5秒）。</p>
+
+<h2>ページ別 表示回数（上位）</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>ページ</th><th>先週</th><th>前週</th><th>増減</th><th>平均エンゲージメント時間（先週）</th></tr></thead>
+  <tbody>
+    <tr><td>/（トップ）</td><td>46</td><td>97</td><td class="down">−52.6%</td><td>10秒</td></tr>
+    <tr><td>/recruit/</td><td>25</td><td>75</td><td class="down">−66.7%</td><td>37秒</td></tr>
+    <tr><td>/company/</td><td>18</td><td>53</td><td class="down">−66.0%</td><td>42秒</td></tr>
+    <tr><td>/about/</td><td>9</td><td>7</td><td class="up">+28.6%</td><td>21秒</td></tr>
+    <tr><td>/services/hanabase/</td><td>7</td><td>8</td><td class="down">−12.5%</td><td>18秒</td></tr>
+    <tr><td>/contact/</td><td>5</td><td>11</td><td class="down">−54.5%</td><td>1秒</td></tr>
+    <tr><td>/news/</td><td>5</td><td>7</td><td class="down">−28.6%</td><td>1秒</td></tr>
+    <tr><td>/recruit/jobs/1</td><td>3</td><td>1</td><td class="up">+200%</td><td>5秒</td></tr>
+    <tr><td>/services/</td><td>3</td><td>8</td><td class="down">−62.5%</td><td>8秒</td></tr>
+    <tr><td>/news/1/</td><td>2</td><td>5</td><td class="down">−60.0%</td><td>38秒</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">/about/ と /recruit/jobs/1 は増加しているが、件数が少なく有意な変化とは言えない。</p>
+
+<h2>Google 検索（Search Console）</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>項目</th><th>先週</th><th>前週</th></tr></thead>
+  <tbody>
+    <tr><td>クリック数</td><td>3</td><td>12</td></tr>
+    <tr><td>表示回数</td><td>86</td><td>108</td></tr>
+    <tr><td>クリック率</td><td>3.49%</td><td>11.11%</td></tr>
+    <tr><td>平均掲載順位</td><td>22.6</td><td>18.6</td></tr>
+  </tbody>
+</table>
+</div>
+<ul>
+  <li><span class="tag fact">事実</span>減少はほぼ指名検索「ジラフラワー」：クリック 11→3、表示 16→4（順位は1.2→1.8位で上位を維持）。</li>
+  <li><span class="tag fact">事実</span>「埼玉県 装花 事業内容 会社案内」は表示9回あるが平均47位でクリック0。</li>
+  <li><span class="tag fact">事実</span>GA の Organic Search（27/78）と Search Console のクリック数（3/12）は一致しない。GA側には Yahoo!・Bing 等も含まれる。</li>
+</ul>
+
+<h2>前週が増えた要因の見立て</h2>
+<ul>
+  <li><span class="tag hypo">仮説</span>前週の増加は「社名検索」と「/recruit/・/company/」の閲覧増が中心。外部のきっかけ（Indeed 求人の更新・露出、SNS、口コミ等）で社名を知った人が、採用・会社情報を確認しに来た動きと整合する。</li>
+  <li><span class="tag hypo">仮説</span>応募は Indeed の直接応募が中心のため、サイト側の数値だけでは採用効果を評価できない。</li>
+</ul>
+
+<h2>確認・対応事項</h2>
+<ul>
+  <li><span class="tag warn">要確認</span>前週（11/30〜12/6）に Indeed 側で求人の更新・掲載強化などの動きがあったか。</li>
+  <li><span class="tag warn">要確認</span>キーイベントが 11/16〜22週の3件以降 0件。キーイベント設定（問い合わせ送信等）が外れていないか、実際に成果がないのかを確認する。</li>
+  <li><span class="tag warn">要確認</span>/contact/ の平均エンゲージメント時間が1秒（前週26秒）。フォームの表示・動作に問題がないか確認する。</li>
+</ul>
+
+<h2>未確認事項・注意</h2>
+<ul>
+  <li>Search Console のデータは通常約2日遅れて反映されるため、先週分は少なめに出ている可能性がある。</li>
+  <li>日別の内訳、自然検索の検索エンジン別（Google / Yahoo! 等）の内訳は未取得。</li>
+  <li>件数が少ないため（週100セッション前後）、ページ単位の増減率はブレが大きい。</li>
+</ul>
+
+<footer>作成：Claude ／ データ取得：2026/12/15 GA4 画面より ／ ブランド：ジラフラワー</footer>
+</div>
+</body>
+</html>
