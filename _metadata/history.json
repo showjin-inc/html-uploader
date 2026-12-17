@@ -187,17 +187,6 @@
     "pageUrl": "https://share.showjin.co.jp/showjin/yef1np.html"
   },
   {
-    "id": "2026-11-16T08-23-38",
-    "brand": "sj",
-    "title": "hanabacca編集する人探し資料",
-    "author": "萩原",
-    "fileName": "43pykg.html",
-    "filePath": "showjin/43pykg.html",
-    "createdAt": "2026-11-16",
-    "expiresAt": "2026-12-16",
-    "pageUrl": "https://share.showjin.co.jp/showjin/43pykg.html"
-  },
-  {
     "id": "2026-11-19T05-27-30",
     "brand": "sj",
     "title": "ハナバッカ_撮影動画制作_打ち合わせ報告",
@@ -484,17 +473,6 @@
     "pageUrl": "https://share.showjin.co.jp/copain/hdgpvw.html"
   },
   {
-    "id": "2026-12-09T10-42-36",
-    "brand": "cp",
-    "title": "AirWork有料広告_試験運用",
-    "author": "石井　愛",
-    "fileName": "c9yjbl.html",
-    "filePath": "copain/c9yjbl.html",
-    "createdAt": "2026-12-09",
-    "expiresAt": "2026-12-16",
-    "pageUrl": "https://share.showjin.co.jp/copain/c9yjbl.html"
-  },
-  {
     "id": "2026-12-14T08-50-28",
     "brand": "sj",
     "title": "SNS共有資料",
@@ -636,5 +614,16 @@
     "createdAt": "2026-12-16",
     "expiresAt": "2027-01-15",
     "pageUrl": "https://share.showjin.co.jp/showjin/wjld5d.html"
+  },
+  {
+    "id": "2026-12-17T05-28-44",
+    "brand": "cp",
+    "title": "コパン売上　2026年12月16日時点",
+    "author": "石井　愛",
+    "fileName": "sepfd4.html",
+    "filePath": "copain/sepfd4.html",
+    "createdAt": "2026-12-17",
+    "expiresAt": null,
+    "pageUrl": "https://share.showjin.co.jp/copain/sepfd4.html"
   }
 ]
