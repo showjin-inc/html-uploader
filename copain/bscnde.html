@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>売上状況共有 12月16日時点</title>
+<meta name="claude:search" content="12月と1月の売上状況をまとめた社内共有ページ。派遣と紹介の売上、目標に対する達成率、前週からの増加、稼働人数、1月の見込みの内訳と、12月稼働者の1月の状況を一覧で見られる。月次の売上レポートや週次の売上報告にあたる。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#123441);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6f0f3);--sub:light-dark(#4a5d68,#9fb4bd);--brown:light-dark(#a8551b,#e08a4c);--mag:light-dark(#d6127e,#ff5cad);--line:light-dark(#d9d6c4,#24414d);--card:light-dark(#ffffff,#132a34)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--land);color:var(--ink);font:16px/1.6 Overpass,"Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Sans JP",Overpass,sans-serif;line-height:1.15;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.num{font-family:Overpass,sans-serif;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--sea);padding:36px 0 40px}
+header .date{color:var(--sub);font-size:15px;margin:0 0 6px}
+header h1{font-size:clamp(28px,4.5vw,46px);font-weight:900}
+header p.lead{margin:12px 0 0;font-size:17px;max-width:62ch}
+.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;margin-top:28px}
+.m{background:var(--card);border-radius:14px;padding:22px 22px 20px}
+.m h2{font-size:22px;font-weight:900;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.m h2 span{font-size:15px;font-weight:600;color:var(--sub)}
+.pct{font-size:clamp(48px,7vw,68px);font-weight:800;line-height:1;margin:14px 0 4px;color:var(--brown)}
+.pct small{font-size:.4em;color:var(--sub);font-weight:600;margin-left:6px}
+.bar{height:14px;background:var(--line);border-radius:7px;overflow:hidden;display:flex;margin:12px 0 6px}
+.bar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--sub)}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:16px 0 0}
+dt{color:var(--sub)}
+dd{margin:0;text-align:end;font-weight:600}
+dd.hl{color:var(--mag)}
+dd.sub,dt.sub{font-size:14px;font-weight:400}
+dt.sub{padding-left:1em}
+.note{font-size:13px;color:var(--sub);margin:12px 0 0}
+</style>
+<header>
+<div class="wrap">
+<p class="date">株式会社コパン　2026年12月16日時点</p>
+<h1>12月は目標の92.3%、1月は見込みで70.5%</h1>
+<p class="lead">12月は紹介手数料858,858円が加わり、前週から1,182,362円増えました。1月はSEに配置済みの9人に、稼働予定ありの7人を加えた16人で見込みを出しています。</p>
+
+<div class="months">
+<section class="m">
+<h2>12月の売上 <span>目標 <span class="num">7,800,000</span>円</span></h2>
+<div class="pct num">92.3%<small>達成率</small></div>
+<div class="bar"><i style="width:77.2%;background:var(--brown)"></i><i style="width:4.1%;background:var(--mag)"></i><i style="width:11%;background:#2b7a99"></i></div>
+<div class="legend"><span><b style="background:var(--brown)"></b>前週時点まで</span><span><b style="background:var(--mag)"></b>今週の派遣の増加分</span><span><b style="background:#2b7a99"></b>紹介手数料</span></div>
+<dl>
+<dt>現在の売上</dt><dd class="num">7,201,189円</dd>
+<dt class="sub">派遣</dt><dd class="num sub">6,342,331円</dd>
+<dt class="sub">紹介（紹介手数料）</dt><dd class="num sub">858,858円</dd>
+<dt>前週（12月9日時点）</dt><dd class="num">6,018,827円</dd>
+<dt>前週からの増加</dt><dd class="num hl">+1,182,362円（+19.6%）</dd>
+<dt class="sub">派遣</dt><dd class="num sub">+323,504円</dd>
+<dt class="sub">紹介</dt><dd class="num sub">+858,858円</dd>
+<dt>目標まであと</dt><dd class="num">598,811円</dd>
+<dt>稼働人数</dt><dd class="num">24人</dd>
+</dl>
+</section>
+
+<section class="m">
+<h2>1月の売上見込み <span>目標 <span class="num">5,040,000</span>円</span></h2>
+<div class="pct num">70.5%<small>見込みでの達成率</small></div>
+<div class="bar"><i style="width:40.2%;background:var(--brown)"></i><i style="width:30.3%;background:var(--mag)"></i></div>
+<div class="legend"><span><b style="background:var(--brown)"></b>SEに配置済み</span><span><b style="background:var(--mag)"></b>稼働予定あり</span></div>
+<dl>
+<dt>見込み合計</dt><dd class="num">3,551,851円</dd>
+<dt class="sub">SEに配置済み（9人）</dt><dd class="num sub">2,024,372円</dd>
+<dt class="sub">稼働予定あり（7人）</dt><dd class="num sub">1,527,479円</dd>
+<dt>目標まであと</dt><dd class="num hl">1,488,149円</dd>
+<dt>稼働人数（見込み）</dt><dd class="num">16人</dd>
+</dl>
+<p class="note">※「稼働予定あり」の金額は、12月の実績から年始の3日分（12月の1日平均×3日）を引いて出しています。</p>
+</section>
+</div>
+</div>
+</header>
+
+<style>
+.status{padding:40px 0 20px}
+.status h2{font-size:clamp(22px,3vw,28px);font-weight:900}
+.status p.lead{color:var(--sub);margin:6px 0 20px}
+.stack-bar{display:flex;height:34px;border-radius:8px;overflow:hidden;font-size:13px;font-weight:600;color:#fff}
+.stack-bar div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:22px}
+.g{border-top:5px solid;padding:12px 0 0}
+.g h3{margin:0;font-size:17px;display:flex;justify-content:space-between}
+.g ul{list-style:none;margin:8px 0 0;padding:0}
+.g li{padding:5px 0;border-bottom:1px solid var(--line)}
+</style>
+<section class="status">
+<div class="wrap">
+<h2>12月稼働者24人の、1月の状況</h2>
+<p class="lead">16人が1月も稼働する見込みです。検討中と保留の5人が全員決まれば、最大21人になります。</p>
+<div class="stack-bar" id="sb"></div>
+<div class="groups" id="gr"></div>
+</div>
+</section>
+
+<style>
+.detail{padding:30px 0 50px}
+.detail h2{font-size:clamp(20px,2.6vw,24px);font-weight:900}
+.detail p.lead{color:var(--sub);margin:6px 0 16px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:end}
+th:first-child,td:first-child{text-align:start}
+th{color:var(--sub);font-weight:600;font-size:14px}
+tfoot td{font-weight:800;border-bottom:0;border-top:2px solid var(--ink)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--sub)}.stack td:empty{display:none}tfoot td{border-top:0}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<section class="detail">
+<div class="wrap">
+<h2>「稼働予定あり」7人の1月見込みの内訳</h2>
+<p class="lead">12月の実績を出勤日数で割った1日平均の3日分を、12月の合計から引いています。森さんの12月17日（請求0円）は出勤日数に入れていません。</p>
+<table class="stack">
+<thead><tr><th>スタッフ名</th><th>12月実績</th><th>出勤日数</th><th>1日平均</th><th>3日分</th><th>1月見込み</th></tr></thead>
+<tbody id="tb"></tbody>
+<tfoot><tr><td>合計</td><td class="num">1,956,250</td><td></td><td></td><td class="num">−428,771</td><td class="num">1,527,479</td></tr></tfoot>
+</table>
+</div>
+</section>
+
+<script>
+{
+const C={se:'#a8551b',yes:'#d6127e',kentou:'#2b7a99',horyu:'#8a8f6a',nashi:'#9aa3a8'};
+const G=[
+ {k:'se',t:'SEに配置済み',n:['名久井 章宏','山崎 彩子','下川 浩','秋吉 有紀','安田 明美','山本 多麻','小河 ひろみ','杉原 あおい','森本 栄子']},
+ {k:'yes',t:'稼働予定あり',n:['森 由加里','匝瑳 初惠','大石 陽子','坪田 彩加','長野 なな','阿部 恵','長尾 由香']},
+ {k:'kentou',t:'検討中',n:['沖倉 暁子','沖原 由佳','宮部 泰代']},
+ {k:'horyu',t:'保留',n:['百田 るみこ','酒井 華菜恵']},
+ {k:'nashi',t:'稼働なし',n:['梅田 瑞保','越光 進','原 宏行']}
+];
+const tot=G.reduce((s,g)=>s+g.n.length,0);
+document.getElementById('sb').innerHTML=G.map(g=>`<div style="width:${g.n.length/tot*100}%;background:${C[g.k]}" title="${g.t}">${g.n.length}人</div>`).join('');
+document.getElementById('gr').innerHTML=G.map(g=>`<div class="g" style="border-color:${C[g.k]}"><h3><span>${g.t}</span><span class="num">${g.n.length}人</span></h3><ul>${g.n.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const R=[['森 由加里',352075,15,23472,70415,281660],['長尾 由香',149296,8,18662,55986,93310],['阿部 恵',295464,12,24622,73866,221598],['長野 なな',276530,13,21272,63815,212715],['坪田 彩加',292728,19,15407,46220,246508],['大石 陽子',291757,14,20840,62519,229238],['匝瑳 初惠',298400,16,18650,55950,242450]];
+const f=v=>v.toLocaleString('ja-JP');
+document.getElementById('tb').innerHTML=R.map(r=>`<tr><td>${r[0]}</td><td class="num">${f(r[1])}</td><td class="num">${r[2]}日</td><td class="num">${f(r[3])}</td><td class="num">−${f(r[4])}</td><td class="num">${f(r[5])}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
