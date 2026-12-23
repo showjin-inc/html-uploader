@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>売上状況共有 12月23日時点</title>
+<meta name="claude:search" content="12月と1月の売上状況をまとめた社内共有ページ。派遣と紹介の売上、目標に対する達成率、前週からの増加、1月の見込みの内訳と、まだ見込みのスタッフの金額を見られる。週次の売上報告にあたる。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#123441);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6f0f3);--sub:light-dark(#4a5d68,#9fb4bd);--brown:light-dark(#a8551b,#e08a4c);--mag:light-dark(#d6127e,#ff5cad);--blue:light-dark(#2b7a99,#5fb3d4);--line:light-dark(#d9d6c4,#24414d);--card:light-dark(#ffffff,#132a34)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--land);color:var(--ink);font:16px/1.6 Overpass,"Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Sans JP",Overpass,sans-serif;line-height:1.15;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.num{font-family:Overpass,sans-serif;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--sea);padding:36px 0 40px}
+header .date{color:var(--sub);font-size:15px;margin:0 0 6px}
+header h1{font-size:clamp(28px,4.5vw,46px);font-weight:900}
+header p.lead{margin:12px 0 0;font-size:17px;max-width:62ch}
+.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;margin-top:28px}
+.m{background:var(--card);border-radius:14px;padding:22px 22px 20px}
+.m h2{font-size:22px;font-weight:900;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.m h2 span{font-size:15px;font-weight:600;color:var(--sub)}
+.pct{font-size:clamp(48px,7vw,68px);font-weight:800;line-height:1;margin:14px 0 4px;color:var(--brown)}
+.pct small{font-size:.4em;color:var(--sub);font-weight:600;margin-left:6px}
+.bar{height:14px;background:var(--line);border-radius:7px;overflow:hidden;display:flex;margin:12px 0 6px}
+.bar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--sub)}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:16px 0 0}
+dt{color:var(--sub)}
+dd{margin:0;text-align:end;font-weight:600}
+dd.hl{color:var(--mag)}
+dd.sub,dt.sub{font-size:14px;font-weight:400}
+dt.sub{padding-left:1em}
+.note{font-size:13px;color:var(--sub);margin:12px 0 0}
+</style>
+<header>
+<div class="wrap">
+<p class="date">株式会社コパン　2026年12月23日時点</p>
+<h1>12月は目標の93.6%、1月は見込みで77.5%</h1>
+<p class="lead">12月は目標まであと501,676円です。1月はSEに配置済みの分に、まだ見込みの坪田さん・大石さんの分を足しています。酒井さんの5日間分はまだ入っていません。</p>
+
+<div class="months">
+<section class="m">
+<h2>12月の売上 <span>目標 <span class="num">7,800,000</span>円</span></h2>
+<div class="pct num">93.6%<small>達成率</small></div>
+<div class="bar"><i style="width:82.6%;background:var(--brown)"></i><i style="width:11%;background:var(--blue)"></i></div>
+<div class="legend"><span><b style="background:var(--brown)"></b>派遣</span><span><b style="background:var(--blue)"></b>紹介（紹介手数料）</span></div>
+<dl>
+<dt>現在の売上</dt><dd class="num">7,298,324円</dd>
+<dt class="sub">派遣</dt><dd class="num sub">6,439,466円</dd>
+<dt class="sub">紹介（紹介手数料）</dt><dd class="num sub">858,858円</dd>
+<dt>前週（12月16日時点）</dt><dd class="num">7,201,189円</dd>
+<dt>前週からの増加</dt><dd class="num hl">+97,135円（+1.3%）</dd>
+<dt>目標まであと</dt><dd class="num">501,676円</dd>
+</dl>
+</section>
+
+<section class="m">
+<h2>1月の売上見込み <span>目標 <span class="num">5,040,000</span>円</span></h2>
+<div class="pct num">77.5%<small>見込みでの達成率</small></div>
+<div class="bar"><i style="width:70.3%;background:var(--brown)"></i><i style="width:7.2%;background:var(--mag)"></i></div>
+<div class="legend"><span><b style="background:var(--brown)"></b>SEに配置済み</span><span><b style="background:var(--mag)"></b>まだ見込み（坪田さん・大石さん）</span></div>
+<dl>
+<dt>見込み合計</dt><dd class="num">3,906,695円</dd>
+<dt class="sub">SEに配置済み（派遣）</dt><dd class="num sub">3,545,568円</dd>
+<dt class="sub">まだ見込み（坪田さん・大石さん）</dt><dd class="num sub">361,127円</dd>
+<dt class="sub">まだ見込み（酒井さん）</dt><dd class="sub">未計算</dd>
+<dt>目標まであと</dt><dd class="num hl">1,133,305円</dd>
+</dl>
+<p class="note">※酒井さんの5日間分が入ると、見込み合計はその分増えます。</p>
+</section>
+</div>
+</div>
+</header>
+
+<style>
+.detail{padding:36px 0 50px}
+.detail h2{font-size:clamp(20px,2.6vw,24px);font-weight:900}
+.detail p.lead{color:var(--sub);margin:6px 0 16px;max-width:70ch}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:end}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:start}
+th{color:var(--sub);font-weight:600;font-size:14px}
+tfoot td{font-weight:800;border-bottom:0;border-top:2px solid var(--ink)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--sub)}.stack td:empty{display:none}tfoot td{border-top:0}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<section class="detail">
+<div class="wrap">
+<h2>1月にまだ見込みの3人</h2>
+<p class="lead">金額は12月の実績から年始の3日分（12月の1日平均×3日）を引いて出しています。大石さんは半月分なので、その半分にしています。</p>
+<table class="stack">
+<thead><tr><th>スタッフ名</th><th>予定</th><th>12月実績</th><th>年始3日分を引いた額</th><th>1月見込み</th></tr></thead>
+<tbody>
+<tr><td>坪田 彩加</td><td>1月分</td><td class="num">292,728</td><td class="num">246,508</td><td class="num">246,508</td></tr>
+<tr><td>大石 陽子</td><td>1月の半月分</td><td class="num">291,757</td><td class="num">229,238</td><td class="num">114,619</td></tr>
+<tr><td>酒井 華菜恵</td><td>5日間の派遣予定</td><td>−</td><td>−</td><td>未計算</td></tr>
+</tbody>
+<tfoot><tr><td>合計</td><td></td><td></td><td></td><td class="num">361,127</td></tr></tfoot>
+</table>
+</div>
+</section>
+</body>
+</html>
